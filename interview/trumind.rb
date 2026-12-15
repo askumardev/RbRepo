@@ -10,4 +10,7 @@
 9. Without horizontal scaling, using single server
    how to provide service at a traffic peak situation
 10. authentication and autherisation and what level it is applied
-11.
+11. threads vs workers
+12. sqs
+13. how to create a column in production
+14.
