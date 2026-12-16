@@ -1,3 +1,4 @@
+---------------L1-----------------------------
 1. request & response life cycle
 2. extend vs prepend vs include
 3. includes vs eager_load vs
@@ -14,3 +15,5 @@
 12. sqs
 13. how to create a column in production
 14.
+
+-----------------L2--------------------
