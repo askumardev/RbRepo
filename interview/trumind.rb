@@ -14,6 +14,6 @@
 11. threads vs workers
 12. sqs
 13. how to create a column in production
-14.
+14. types of indexes
 
 -----------------L2--------------------

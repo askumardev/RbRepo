@@ -5,22 +5,28 @@ def decode_string(s)
   current_string = ""
   current_number = 0
 
+  # Process the encoded string one character at a time.
   s.each_char do |char|
+    # Build multi-digit numbers one digit at a time.
     if char.match?(/[0-9]/)
       current_number = current_number * 10 + char.to_i
 
+    # Opening brackets save the outer text and repeat count before decoding
+    # the nested text that follows.
     elsif char == '['
       stack << [current_string, current_number]
 
       current_string = ""
       current_number = 0
 
+    # Closing brackets restore the outer text and repeat the decoded section.
     elsif char == ']'
       previous_string, repeat_count = stack.pop
 
       current_string = previous_string +
                        (current_string * repeat_count)
 
+    # Ordinary characters belong to the current decoded section.
     else
       current_string += char
     end
