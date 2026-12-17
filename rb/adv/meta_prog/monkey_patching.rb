@@ -1,6 +1,7 @@
 # ruby adv/monkey_patching.rb
 
-# Monkey patching in Ruby refers to the practice of dynamically modifying or extending classes or modules at runtime.
+# Monkey patching in Ruby refers to the practice of dynamically modifying or extending classes 
+# or modules at runtime.
 # While it can be a powerful tool,
 # it should be used with caution as it can lead to unexpected behavior and maintenance challenges.
 
