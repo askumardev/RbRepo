@@ -40,17 +40,17 @@ end
 
 p merge_str(str1, str2)
 
-p "----------without default methods-----------------"
-def merge_str_alt(str1, str2)
-  result = ""
-  index = 0
+# p "----------without default methods-----------------"
+# def merge_str_alt(str1, str2)
+#   result = ""
+#   index = 0
 
-  while index < str1.length || index < str2.length
-    result << str1[index] if index < str1.length
-    result << str2[index] if index < str2.length
-    index += 1
-  end
+#   while index < str1.length || index < str2.length
+#     result << str1[index] if index < str1.length
+#     result << str2[index] if index < str2.length
+#     index += 1
+#   end
 
-  result
-end
-p merge_str_alt(str1, str2)
+#   result
+# end
+# p merge_str_alt(str1, str2)
