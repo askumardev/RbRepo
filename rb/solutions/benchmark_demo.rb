@@ -1,4 +1,4 @@
-# ruby solutions/benchmark_demo.rb
+# ruby rb/solutions/benchmark_demo.rb
 
 require 'benchmark'
 

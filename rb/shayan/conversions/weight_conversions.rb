@@ -1,4 +1,4 @@
-# ruby shayan/conversions/weight_conversions.rb
+# ruby rb/shayan/conversions/weight_conversions.rb
 
 # A ruby program for weight conversions
 

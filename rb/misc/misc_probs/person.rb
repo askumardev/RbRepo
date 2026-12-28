@@ -1,4 +1,4 @@
-# ruby misc/person.rb
+# ruby rb/misc/misc_probs/person.rb
 
 # Classes: Person
 #

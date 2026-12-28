@@ -1,4 +1,4 @@
-# ruby misc/board.rb
+# ruby rb/misc/misc_probs/board.rb
 
 # Classes: Board
 

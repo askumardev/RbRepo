@@ -1,4 +1,4 @@
-# ruby misc/mode.rb
+# ruby rb/misc/misc_probs/mode.rb
 
 # Method name: mode
 # Inputs:      An arbitrary array -- could be of anything

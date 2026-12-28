@@ -1,4 +1,4 @@
-# ruby misc/print_pyramid.rb
+# ruby rb/misc/misc_probs/print_pyramid.rb
 
 # Method name: print_pyramid
 # Input: a number n

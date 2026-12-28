@@ -1,4 +1,4 @@
-# ruby misc/fibonacci.rb
+# ruby rb/misc/misc_probs/fibonacci.rb
 
 # Method name: fibonacci
 # Inputs:      A single non-negative integer, n

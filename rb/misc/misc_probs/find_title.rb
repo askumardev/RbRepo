@@ -1,4 +1,4 @@
-# ruby misc/find_title.rb
+# ruby rb/misc/misc_probs/find_title.rb
 
 # Method name: find_title
 # Inputs:      A URL

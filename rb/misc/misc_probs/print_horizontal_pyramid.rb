@@ -1,4 +1,4 @@
-# ruby misc/print_horizontal_pyramid.rb
+# ruby rb/misc/misc_probs/print_horizontal_pyramid.rb
 
 # Method name: print_horizontal_pyramid
 # Input: a number n

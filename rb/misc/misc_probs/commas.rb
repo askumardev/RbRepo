@@ -1,4 +1,4 @@
-# ruby misc_probs/commas.rb
+# ruby rb/misc/misc_probs/commas.rb
 
 # Method name: commas
 # Inputs:      A number, n

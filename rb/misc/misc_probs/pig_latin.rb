@@ -1,4 +1,4 @@
-# ruby misc/pig_latin.rb
+# ruby rb/misc/misc_probs/pig_latin.rb
 
 # Method name: pig_latin
 # Inputs:      A string representing a single word (i.e., no spaces)

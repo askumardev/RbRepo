@@ -1,4 +1,4 @@
-# ruby misc/shortest_string.rb
+# ruby rb/misc/misc_probs/shortest_string.rb
 
 # Method name: shortest_string(list)
 # Inputs:      a list of strings

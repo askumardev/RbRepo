@@ -1,4 +1,4 @@
-# ruby misc/to_roman.rb
+# ruby rb/misc/misc_probs/to_roman.rb
 
 # Method name: to_roman
 # Inputs:      A number

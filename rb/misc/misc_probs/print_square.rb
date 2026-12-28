@@ -1,4 +1,4 @@
-# ruby misc/print_square.rb
+# ruby rb/misc/misc_probs/print_square.rb
 
 # Method name: print_square
 # Input: a number n

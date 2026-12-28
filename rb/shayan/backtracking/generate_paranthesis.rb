@@ -1,4 +1,4 @@
-# ruby shayan/backtracking/generate_paranthesis.rb
+# ruby rb/shayan/backtracking/generate_paranthesis.rb
 
 # Given n pairs of parentheses, write a function to generate all combinations
 # of well-formed parentheses.

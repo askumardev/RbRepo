@@ -1,4 +1,4 @@
-# ruby misc/word_count.rb
+# ruby rb/misc/misc_probs/word_count.rb
 
 # Method name: word_count
 # Input: A string representing an English sentence

@@ -1,4 +1,4 @@
-# ruby misc/count_in_list.rb
+# ruby rb/misc/misc_probs/count_in_list.rb
 
 # Method name: count_in_list(list, item_to_count)
 # Inputs:      1. a list of anything, 2. an item for us to count in the list

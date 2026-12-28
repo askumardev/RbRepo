@@ -1,4 +1,4 @@
-# ruby misc/bottles.rb
+# ruby rb/misc/misc_probs/bottles.rb
 
 # Method name: bottles
 # Inputs:      A number, n

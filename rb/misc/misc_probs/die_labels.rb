@@ -1,4 +1,4 @@
-# ruby misc/die_labels.rb
+# ruby rb/misc/misc_probs/die_labels.rb
 
 # Classes: Die
 

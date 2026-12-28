@@ -1,4 +1,4 @@
-# ruby shayan/dynamic_prog/fibonacci.rb
+# ruby rb/shayan/dynamic_prog/fibonacci.rb
 
 # The Fibonacci numbers, commonly denoted F(n) form a sequence,
 # called the Fibonacci sequence, such that # each number is the sum

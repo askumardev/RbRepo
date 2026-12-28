@@ -1,4 +1,4 @@
-# ruby misc/rot13.rb
+# ruby rb/misc/misc_probs/rot13.rb
 
 # Method name: rot13
 # Inputs:      A String to be encoded in ROT13

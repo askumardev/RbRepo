@@ -1,4 +1,4 @@
-# ruby misc/to_english.rb
+# ruby rb/misc/misc_probs/to_english.rb
 
 # Method name: to_english
 # Inputs:      A number

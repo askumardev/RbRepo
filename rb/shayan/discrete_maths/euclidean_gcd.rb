@@ -1,4 +1,4 @@
-# ruby shayan/discrete_maths/euclidean_gcd.rb
+# ruby rb/shayan/discrete_maths/euclidean_gcd.rb
 
 # https://en.wikipedia.org/wiki/Euclidean_algorithm
 

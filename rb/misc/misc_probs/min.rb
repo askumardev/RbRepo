@@ -1,4 +1,4 @@
-# ruby misc/min.rb
+# ruby rb/misc/misc_probs/min.rb
 
 # Method name: min
 # Input: a list of numbers

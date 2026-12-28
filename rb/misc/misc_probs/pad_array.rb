@@ -1,4 +1,4 @@
-# ruby misc/pad_array.rb
+# ruby rb/misc/misc_probs/pad_array.rb
 
 # Method name: pad_array
 # Inputs:      An array, a minimum size, and a padding element

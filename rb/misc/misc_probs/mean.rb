@@ -1,4 +1,4 @@
-# ruby misc/mean.rb
+# ruby rb/misc/misc_probs/mean.rb
 
 # Method name: mean
 # Input: a list of numbers

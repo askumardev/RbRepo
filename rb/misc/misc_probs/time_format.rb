@@ -1,4 +1,4 @@
-# ruby misc/time_format.rb
+# ruby rb/misc/misc_probs/time_format.rb
 
 # Method name: time_format
 # Inputs:      A number, representing seconds

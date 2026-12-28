@@ -1,4 +1,4 @@
-# ruby misc/count_max.rb
+# ruby rb/misc/misc_probs/count_max.rb
 
 # Method name: count_max
 # Inputs:      A list of numbers

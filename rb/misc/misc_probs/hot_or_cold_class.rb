@@ -1,4 +1,4 @@
-# ruby misc/hot_or_cold_class.rb
+# ruby rb/misc/misc_probs/hot_or_cold_class.rb
 
 # Classes: HotOrCold
 

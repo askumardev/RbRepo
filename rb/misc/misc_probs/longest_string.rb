@@ -1,4 +1,4 @@
-# ruby misc/longest_string.rb
+# ruby rb/misc/misc_probs/longest_string.rb
 
 # Method name: longest_string(list)
 # Inputs:      a list of strings

@@ -1,4 +1,4 @@
-# ruby shayan/bit_manipulation/power_of_two.rb
+# ruby rb/shayan/bit_manipulation/power_of_two.rb
 
 # Power of 2
 #

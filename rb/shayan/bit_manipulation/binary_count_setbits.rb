@@ -1,4 +1,4 @@
-# ruby shayan/bit_manipulation/binary_count_setbits.rb
+# ruby rb/shayan/bit_manipulation/binary_count_setbits.rb
 
 def binary_count_setbits(x)
   raise 'Input must be a positive integer' if x < 0

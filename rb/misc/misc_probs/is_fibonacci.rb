@@ -1,4 +1,4 @@
-# ruby misc/is_fibonacci.rb
+# ruby rb/misc/misc_probs/is_fibonacci.rb
 
 # Method:  is_fibonacci?(n)
 # Inputs:  A single non-negative integer +n+
@@ -23,7 +23,7 @@ BIG_FIB_INPUT = 2**18
 def is_fibonacci?(n)
   # Everything's a Fibonacci number!  Yay.
   # Run the home-made test suite to see it fail:
-  #   ruby is_fibonacci.rb --test
+  #   ruby rb/misc/misc_probs/is_fibonacci.rb --test
   return true
 end
 

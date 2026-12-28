@@ -1,4 +1,4 @@
-# ruby misc/print_triangle.rb
+# ruby rb/misc/misc_probs/print_triangle.rb
 
 # Method name: print_triangle
 # Input: a number n

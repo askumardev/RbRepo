@@ -126,4 +126,4 @@ end
 
 
 # bundle audit update
-# ruby misc/cve_audit.rb
+# ruby rb/misc/cve_audit.rb

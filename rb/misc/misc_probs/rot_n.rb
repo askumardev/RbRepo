@@ -1,4 +1,4 @@
-# ruby misc/rot_n.rb
+# ruby rb/misc/misc_probs/rot_n.rb
 
 # Method name: rot_n
 # Inputs:      A String to be encoded plus an integer to "rotate" by

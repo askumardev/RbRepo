@@ -1,4 +1,4 @@
-# ruby shayan/bit_manipulation/single_bit_binary_operations.rb
+# ruby rb/shayan/bit_manipulation/single_bit_binary_operations.rb
 
 def set_bit(x, position)
   raise "position must be >= 0" if position < 0

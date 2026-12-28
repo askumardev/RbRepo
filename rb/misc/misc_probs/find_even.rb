@@ -1,4 +1,4 @@
-# ruby misc/find_even.rb
+# ruby rb/misc/misc_probs/find_even.rb
 
 # Method name: find_even
 # Inputs:      An array of integers

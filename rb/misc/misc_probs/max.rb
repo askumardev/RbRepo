@@ -1,4 +1,4 @@
-# ruby misc/max.rb
+# ruby rb/misc/misc_probs/max.rb
 
 # Method name: max
 # Input: a list of numbers
@@ -32,7 +32,7 @@ end
 # $0 is always the name of the program beind executed.
 #
 # This means that if we run this file directly, i.e.,
-#     ruby max.rb
+#     ruby rb/misc/misc_probs/max.rb
 # then everything below will be executed.
 #
 # If, however, we include this file in another Ruby program via

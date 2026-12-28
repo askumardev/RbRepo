@@ -1,4 +1,4 @@
-# ruby misc/run_length_decode.rb
+# ruby rb/misc/misc_probs/run_length_decode.rb
 
 # Method name: run_length_decode
 # Inputs:      A String that has been "run-length encoded"

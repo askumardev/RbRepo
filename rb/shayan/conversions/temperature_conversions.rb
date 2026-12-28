@@ -1,4 +1,4 @@
-# ruby shayan/conversions/temperature_conversions.rb
+# ruby rb/shayan/conversions/temperature_conversions.rb
 
 # A ruby program for temperature conversions
 

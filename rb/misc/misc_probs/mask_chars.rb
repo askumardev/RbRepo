@@ -12,4 +12,4 @@ masked_string = mask_characters("1234567890")
 puts masked_string  # Output: ******7890
 
 
-# ruby misc/mask_chars.rb
+# ruby rb/misc/misc_probs/mask_chars.rb

@@ -1,4 +1,4 @@
-# ruby misc/find_links.rb
+# ruby rb/misc/misc_probs/find_links.rb
 
 # Method name: find_links
 # Inputs:      A website URL

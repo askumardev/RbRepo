@@ -1,4 +1,4 @@
-# ruby misc/sum.rb
+# ruby rb/misc/misc_probs/sum.rb
 
 # Method name: sum
 # Input: a list of numbers

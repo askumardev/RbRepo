@@ -1,4 +1,4 @@
-# ruby misc/factorial.rb
+# ruby rb/misc/misc_probs/factorial.rb
 
 # Method name: factorial
 # Inputs:      A single non-negative integer, n

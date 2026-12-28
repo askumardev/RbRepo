@@ -1,4 +1,4 @@
-# ruby shayan/dynamic_prog/count_sorted_vowel_strings.rb
+# ruby rb/shayan/dynamic_prog/count_sorted_vowel_strings.rb
 
 # Challenge name: Count Sorted Vowel Strings
 #
