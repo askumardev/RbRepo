@@ -1,4 +1,4 @@
-# ruby basics/ObjClsOop/ex1.rb
+# ruby rb/adv/misc/ex1.rb
 
 class Ex1
   def say_hello

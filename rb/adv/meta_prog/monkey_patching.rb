@@ -1,4 +1,4 @@
-# ruby adv/monkey_patching.rb
+# ruby rb/adv/meta_prog/monkey_patching.rb
 
 # Monkey patching in Ruby refers to the practice of dynamically modifying or extending classes 
 # or modules at runtime.

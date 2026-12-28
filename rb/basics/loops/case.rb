@@ -1,4 +1,4 @@
-# ruby basics/loops/case.rb
+# ruby rb/basics/loops/case.rb
 
 def size_description(size)
   case size

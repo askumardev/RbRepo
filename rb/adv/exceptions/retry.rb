@@ -32,4 +32,4 @@ end
 puts fetch_order_status(123)
 
 
-# ruby adv/exceptions/retry.rb
+# ruby rb/adv/exceptions/retry.rb

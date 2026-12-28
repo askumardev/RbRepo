@@ -1,4 +1,4 @@
-# ruby adv/cryptography/encrypt_decrypt_data.rb
+# ruby rb/adv/cryptography/encrypt_decrypt_data.rb
 require 'dotenv'
 require 'openssl'
 require 'base64'

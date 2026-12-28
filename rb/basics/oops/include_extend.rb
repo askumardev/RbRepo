@@ -1,4 +1,4 @@
-# ruby basics/ObjClsOop/include_extend.rb
+# ruby rb/basics/oops/include_extend.rb
 
 module SayHello
 	def hello

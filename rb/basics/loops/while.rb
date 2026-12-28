@@ -1,4 +1,4 @@
-# ruby basics/loops/while.rb
+# ruby rb/basics/loops/while.rb
 
 # while loop is executes repeatedly as long as condition is true
 

@@ -1,4 +1,4 @@
-# ruby basics/swap_without_temp.rb
+# ruby rb/basics/swap_without_temp.rb
 
 a, b = 10, 20
 puts("a = #{a} and b = #{b}")

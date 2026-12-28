@@ -1,4 +1,4 @@
-# ruby basics/Hello.rb
+# ruby rb/basics/Hello.rb
 
 # This is a single line comment.
 

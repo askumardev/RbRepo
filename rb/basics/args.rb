@@ -1,4 +1,4 @@
-# ruby basics/args.rb
+# ruby rb/basics/args.rb
 
 def sample(title:, lang: 'Eng')
   puts title

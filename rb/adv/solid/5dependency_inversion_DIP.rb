@@ -1,4 +1,4 @@
-# ruby solid/dependency_inversion_principle.rb
+# ruby rb/adv/solid/5dependency_inversion_DIP.rb
 
 class UserService
   def initialize(db)

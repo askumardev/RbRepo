@@ -1,4 +1,4 @@
-# ruby basics/ObjClsOop/mixins.rb
+# ruby rb/basics/oops/mixins.rb
 
 # Define a module with some methods
 module Greetings

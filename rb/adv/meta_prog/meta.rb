@@ -1,4 +1,4 @@
-# ruby adv/meta_prog/meta.rb
+# ruby rb/adv/meta_prog/meta.rb
 
 def somemethod
   puts "Enter something"

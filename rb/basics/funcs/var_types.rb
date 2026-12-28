@@ -1,4 +1,4 @@
-# ruby basics/var_types.rb
+# ruby rb/basics/funcs/var_types.rb
 
 =begin
   Local variables : A local variable name starts with a lower case or underscore(_).

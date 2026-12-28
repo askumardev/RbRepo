@@ -1,4 +1,4 @@
-# ruby adv/selftest.rb
+# ruby rb/adv/selftest.rb
 
 class Dog
   def self.bark

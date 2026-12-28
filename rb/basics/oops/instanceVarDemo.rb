@@ -24,4 +24,4 @@ puts "--------------------------"
 
 
 
-# ruby basics/instanceVarDemo.rb
+# ruby rb/basics/oops/instanceVarDemo.rb

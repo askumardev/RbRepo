@@ -1,5 +1,5 @@
 
-# ruby adv/class_hierarchy.rb
+# ruby rb/adv/class_hierarchy.rb
 
 class Person
   attr_accessor :name,:age

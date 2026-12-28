@@ -1,4 +1,4 @@
-# ruby adv/missing_seq.rb
+# ruby rb/adv/missing_seq.rb
 
 def find_missing_number(arr)
   # Step 1: Determine the common difference (assuming it's a constant arithmetic sequence)

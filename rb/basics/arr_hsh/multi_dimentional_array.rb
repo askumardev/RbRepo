@@ -1,4 +1,4 @@
-# ruby arr_hsh/multi_dimentional_array.rb
+# ruby rb/basics/arr_hsh/multi_dimentional_array.rb
 
 def custom_flatten(array)
   flattened_array = []

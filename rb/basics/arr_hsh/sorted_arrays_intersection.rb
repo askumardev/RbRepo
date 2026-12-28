@@ -1,4 +1,4 @@
-# ruby arr_hsh/sorted_arrays_intersection.rb
+# ruby rb/basics/arr_hsh/sorted_arrays_intersection.rb
 
 # Given three integer arrays arr1, arr2 and arr3 sorted in strictly increasing order, return a sorted array of 
 # only the integers that appeared in all three arrays.

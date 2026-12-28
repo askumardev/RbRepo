@@ -23,4 +23,4 @@ class String
 end
 p "true".to_bool
 
-# ruby adv/str_2_boolean.rb
+# ruby rb/adv/str_2_boolean.rb

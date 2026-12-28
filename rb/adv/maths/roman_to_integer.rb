@@ -1,4 +1,4 @@
-# ruby adv/maths/roman_to_integer.rb
+# ruby rb/adv/maths/roman_to_integer.rb
 
 # Challenge name: Roman to Integer
 #

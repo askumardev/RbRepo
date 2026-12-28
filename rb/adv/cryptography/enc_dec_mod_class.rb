@@ -1,4 +1,4 @@
-# ruby adv/cryptography/enc_dec_mod_class.rb
+# ruby rb/adv/cryptography/enc_dec_mod_class.rb
 
 require 'openssl'
 require 'base64'

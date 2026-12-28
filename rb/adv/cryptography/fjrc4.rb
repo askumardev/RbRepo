@@ -1,4 +1,4 @@
-# ruby adv/cryptography/fjrc4.rb
+# ruby rb/adv/cryptography/fjrc4.rb
 
 class FJRC4
   def initialize(key)

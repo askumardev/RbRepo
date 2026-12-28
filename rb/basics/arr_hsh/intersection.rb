@@ -1,4 +1,4 @@
-# ruby arr_hsh/intersection.rb
+# ruby rb/basics/arr_hsh/intersection.rb
 
 # Challenge name: Intersection of two arrays ii
 #

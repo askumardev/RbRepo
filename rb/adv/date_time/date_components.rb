@@ -16,4 +16,4 @@ second = date_time.sec();
 printf "DateTime: %02d/%02d/%04d %02d:%02d:%02d ",day, month,year,hour,minute,second;
 
 
-# ruby adv/date_time/date_components.rb
+# ruby rb/adv/date_time/date_components.rb

@@ -1,4 +1,4 @@
-# ruby basics/comments.rb
+# ruby rb/basics/comments.rb
 
 # this is a single line comment
 

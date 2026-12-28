@@ -1,4 +1,4 @@
-# ruby basics/loops/Demo.rb
+# ruby rb/basics/loops/LoopDemo.rb
 
 @text = "Hello, World!"
 @PI = 3.141592653589793

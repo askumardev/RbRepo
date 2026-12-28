@@ -1,4 +1,4 @@
-# ruby basics/String/string_test.rb
+# ruby rb/basics/str/string_test.rb
 
 # puts 'satish'
 # name = 'satish'

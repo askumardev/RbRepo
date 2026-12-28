@@ -1,4 +1,4 @@
-# ruby adv/cjav/day10.rb
+# ruby rb/adv/cjav/day10.rb
 
 cycles = 0
 cycle_tracker = {}

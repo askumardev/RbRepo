@@ -1,4 +1,4 @@
-# ruby solid/single_responsibility.rb
+# ruby rb/adv/solid/1single_responsibility_SRP.rb
 
 class User
   attr_reader :name, :email

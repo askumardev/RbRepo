@@ -1,4 +1,4 @@
-# ruby arr_hsh/next_greater_element.rb
+# ruby rb/basics/arr_hsh/next_greater_element.rb
 
 # You are given two integer arrays nums1 and nums2 both of unique elements, where nums1 is a subset of nums2.
 #

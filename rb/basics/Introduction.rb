@@ -1,4 +1,4 @@
-# ruby basics/Introduction.rb
+# ruby rb/basics/Introduction.rb
 
 def increment(var)
   var += 1

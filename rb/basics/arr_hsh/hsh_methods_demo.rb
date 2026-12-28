@@ -1,4 +1,4 @@
-# ruby arr_hsh/hsh_methods_demo.rb
+# ruby rb/basics/arr_hsh/hsh_methods_demo.rb
 
 hash = {}
 hash = { key1: 'value1', key2: 'value2' }

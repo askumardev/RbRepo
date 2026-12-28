@@ -1,4 +1,4 @@
-# ruby basics/arth.rb
+# ruby rb/basics/funcs/arth.rb
 
 def arth(num1, num2)
   num1 + num2

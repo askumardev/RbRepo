@@ -1,4 +1,4 @@
-# ruby adv/maths/lucas_series.rb
+# ruby rb/adv/maths/lucas_series.rb
 
 # A ruby program for Lucas series
 #

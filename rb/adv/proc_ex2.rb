@@ -1,4 +1,4 @@
-# ruby adv/proc_ex2.rb
+# ruby rb/adv/proc_ex2.rb
 
 p = proc do |a|
   puts "This is #{a}"

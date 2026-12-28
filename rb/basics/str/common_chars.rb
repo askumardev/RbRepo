@@ -13,4 +13,4 @@ p common_chars
 # p common_chars # => ["e", "v", "l", "o", "p"]
 
 
-# ruby basics/str/common_chars.rb
+# ruby rb/basics/str/common_chars.rb

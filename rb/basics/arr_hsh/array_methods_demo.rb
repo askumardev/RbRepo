@@ -1,4 +1,4 @@
-# ruby arr_hsh/array_methods_demo.rb
+# ruby rb/basics/arr_hsh/array_methods_demo.rb
 
 a = [1,2,2,3,4,5]
 p "-----uniq------"

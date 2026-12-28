@@ -13,4 +13,4 @@ end
 
 print "Largest element is: ",large,"\n";
 
-# ruby arr_hsh/arr_largest.rb
+# ruby rb/basics/arr_hsh/arr_largest.rb

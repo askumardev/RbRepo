@@ -1,4 +1,4 @@
-# ruby adv/maths/ceil_test.rb
+# ruby rb/adv/maths/ceil_test.rb
 
 require 'minitest/autorun'
 require_relative './ceil'

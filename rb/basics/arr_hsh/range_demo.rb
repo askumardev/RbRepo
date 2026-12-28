@@ -1,4 +1,4 @@
-# ruby arr_hsh/range_demo.rb
+# ruby rb/basics/arr_hsh/range_demo.rb
 
 a = (1..5).to_a
 p a

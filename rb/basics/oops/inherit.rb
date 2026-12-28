@@ -1,4 +1,4 @@
-# ruby basics/ObjClsOop/inherit.rb
+# ruby rb/basics/oops/inherit.rb
 
 module A
   def a1

@@ -33,4 +33,4 @@ p home.class # => Struct::Address
 p home.city # "NYC"
 p Address.ancestors
 
-# ruby adv/struct.rb
+# ruby rb/adv/struct.rb

@@ -126,4 +126,4 @@ old_ts_headers = valid_headers.merge(ts: (Time.now.to_i - 1000).to_s)
 valid, message = validator.validate(old_ts_headers, body, method, uri)
 puts "#{message} ❌"
 
-# ruby adv/cryptography/req_validator.rb
+# ruby rb/adv/cryptography/req_validator.rb

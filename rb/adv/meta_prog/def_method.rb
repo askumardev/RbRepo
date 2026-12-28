@@ -1,4 +1,4 @@
-# ruby adv/def_method.rb
+# ruby rb/adv/meta_prog/def_method.rb
 
 class Doctor
   %w[rhinoplasty checkup interpretive_dance].each do |action|

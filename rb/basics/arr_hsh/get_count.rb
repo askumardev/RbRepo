@@ -21,4 +21,4 @@ get_count(str_or_arr)
 str_or_arr = [1,2,2,3,3,3,4,4,4,4,5]
 get_count(str_or_arr)
 
-# ruby arr_hsh/get_count.rb
+# ruby rb/basics/arr_hsh/get_count.rb

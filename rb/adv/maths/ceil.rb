@@ -1,4 +1,4 @@
-# ruby adv/maths/ceil.rb
+# ruby rb/adv/maths/ceil.rb
 
 class Ceil
   class << self

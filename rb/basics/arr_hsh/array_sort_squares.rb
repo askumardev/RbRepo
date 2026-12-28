@@ -1,4 +1,4 @@
-# ruby arr_hsh/array_sorted_squares.rb
+# ruby rb/basics/arr_hsh/array_sort_squares.rb
 
 # Arrays - Sorted Squares
 

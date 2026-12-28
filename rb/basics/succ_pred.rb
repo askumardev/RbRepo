@@ -1,4 +1,4 @@
-# ruby basics/succ_pred.rb
+# ruby rb/basics/succ_pred.rb
 
 num1 = 20;
 num2 = -23

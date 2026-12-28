@@ -1,4 +1,4 @@
-# ruby adv/maths/add_digits.rb
+# ruby rb/adv/maths/add_digits.rb
 
 # Challenge name: Add Digits
 #

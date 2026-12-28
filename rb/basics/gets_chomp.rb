@@ -1,4 +1,4 @@
-# ruby basics/gets_chomp.rb
+# ruby rb/basics/gets_chomp.rb
 
 # "gets" allows user input but a new line will be added after the string 
 #(string means text or a sequence of characters)

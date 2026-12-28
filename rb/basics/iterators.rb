@@ -1,4 +1,4 @@
-# ruby basics/iterators.rb
+# ruby rb/basics/iterators.rb
 
 # Summary:
 # Each -> returns same array

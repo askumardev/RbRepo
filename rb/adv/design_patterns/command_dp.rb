@@ -59,4 +59,4 @@ remote.press_button  # Output: Light is on
 remote.set_command(light_off)
 remote.press_button  # Output: Light is off
 
-# ruby design_patterns/command_dp.rb
+# ruby rb/adv/design_patterns/command_dp.rb

@@ -1,4 +1,4 @@
-# ruby basics/loops/next_loop.rb
+# ruby rb/basics/loops/next_break.rb
 
 i = 0
 loop do

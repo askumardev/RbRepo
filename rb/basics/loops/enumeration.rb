@@ -1,4 +1,4 @@
-# ruby basics/loops/enumeration.rb
+# ruby rb/basics/loops/enumeration.rb
 
 # In Ruby, enumeration typically refers to the process of iterating over a collection of items, 
 # such as an array or a hash. Ruby provides several ways to perform enumeration, and here are 

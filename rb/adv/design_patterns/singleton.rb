@@ -22,7 +22,7 @@ singleton = SingletonExample.instance
 puts singleton.display_message
 puts singleton.display_some_message
 
-# ruby design_patterns/singleton.rb
+# ruby rb/adv/design_patterns/singleton.rb
 
 # require 'singleton'
 

@@ -21,4 +21,4 @@ puts "Jobs added!"
 
 sleep 7
 
-# ruby adv/background_jobs/using_queue.rb
+# ruby rb/adv/background_jobs/using_queue.rb

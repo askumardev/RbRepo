@@ -1,4 +1,4 @@
-# ruby basics/ObjClsOop/Bulb.rb
+# ruby rb/adv/misc/Bulb.rb
 
 class Bulb
   def initialize()

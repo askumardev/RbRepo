@@ -16,4 +16,4 @@ end
 puts Test.hello
 puts Test.new.hello
 
-# ruby adv/meta/ins_cls_eval.rb
+# ruby rb/adv/meta_prog/ins_cls_eval.rb

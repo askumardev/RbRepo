@@ -1,4 +1,4 @@
-# ruby arr_hsh/arr_setter_getter.rb
+# ruby rb/basics/arr_hsh/arr_setter_getter.rb
 
 class MyClass
   attr_accessor :my_array

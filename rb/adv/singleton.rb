@@ -1,4 +1,4 @@
-# ruby adv/singleton.rb
+# ruby rb/adv/singleton.rb
 
 # Class A
 #   def self.hi

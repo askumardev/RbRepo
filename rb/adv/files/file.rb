@@ -1,4 +1,4 @@
-# ruby adv/files/file.rb
+# ruby rb/adv/files/file.rb
 
 file = File.open("rough.txt")
 

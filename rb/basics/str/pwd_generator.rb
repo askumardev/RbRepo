@@ -7,4 +7,4 @@ p password
 password = password.chars.sample(8).join
 puts password
 
-# ruby basics/String/pwd_generator.rb
+# ruby rb/basics/str/pwd_generator.rb

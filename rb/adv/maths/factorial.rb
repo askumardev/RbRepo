@@ -1,4 +1,4 @@
-# ruby adv/maths/factorial.rb
+# ruby rb/adv/maths/factorial.rb
 
 =begin
 A ruby program calculate factorial of a given number.

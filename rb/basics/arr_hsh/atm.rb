@@ -1,4 +1,4 @@
-# ruby arr_hsh/atm.rb
+# ruby rb/basics/arr_hsh/atm.rb
 
 def atm(amount, denominations)
   denominations.each do |note|

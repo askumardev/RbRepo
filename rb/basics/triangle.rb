@@ -5,4 +5,4 @@ count.times do |n|
   puts ' *'* (1 * n + 1)
 end
 
-# ruby basics/triangle.rb
+# ruby rb/basics/triangle.rb

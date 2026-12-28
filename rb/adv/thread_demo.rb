@@ -1,4 +1,4 @@
-# ruby adv/thread_demo.rb
+# ruby rb/adv/thread_demo.rb
 
 counter = 0
 

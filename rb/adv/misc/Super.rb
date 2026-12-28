@@ -1,4 +1,4 @@
-# ruby adv/oops/Super.rb
+# ruby rb/adv/misc/Super.rb
 
 # There are three primary ways to use it:
 

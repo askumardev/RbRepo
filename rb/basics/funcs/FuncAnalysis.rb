@@ -1,4 +1,4 @@
-# ruby basics/FuncAnalysis.rb
+# ruby rb/basics/funcs/FuncAnalysis.rb
 
 def fun1(n)
   m = 0

@@ -1,4 +1,4 @@
-# ruby basics/ObjClsOop/Shape.rb
+# ruby rb/adv/misc/Shape.rb
 
 class Shape
   attr_accessor :colour

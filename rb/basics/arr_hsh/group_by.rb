@@ -4,4 +4,4 @@ grouped = numbers.group_by { |n| n.even? }
 
 puts grouped
 
-# ruby arr_hsh/group_by.rb
+# ruby rb/basics/arr_hsh/group_by.rb

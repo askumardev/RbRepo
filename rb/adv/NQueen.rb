@@ -1,4 +1,4 @@
-# ruby adv/NQueen.rb
+# ruby rb/adv/NQueen.rb
 
 def isPrime(n)
   answer = (n > 1) ? true : false

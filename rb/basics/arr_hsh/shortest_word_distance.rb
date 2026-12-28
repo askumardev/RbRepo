@@ -1,4 +1,4 @@
-# ruby arr_hsh/shortest_word_distance.rb
+# ruby rb/basics/arr_hsh/shortest_word_distance.rb
 
 # Shortest Word Distance
 # Given a list of words and two words word1 and word2,

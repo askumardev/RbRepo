@@ -1,4 +1,4 @@
-# ruby basics/ObjClsOop/ClassExample.rb
+# ruby rb/adv/misc/ClassExample.rb
 
 class ClassExample
   def initialize( name )

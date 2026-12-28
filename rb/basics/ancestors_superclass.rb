@@ -1,4 +1,4 @@
-# ruby basics/ancestors_superclass.rb
+# ruby rb/basics/ancestors_superclass.rb
 
 module SampMod
   def sample

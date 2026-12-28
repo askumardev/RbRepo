@@ -1,4 +1,4 @@
-# ruby arr_hsh/add_digits.rb
+# ruby rb/basics/arr_hsh/add_digits.rb
 
 require 'pry'
 

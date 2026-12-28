@@ -1,4 +1,4 @@
-# ruby basics/proc_lambda.rb
+# ruby rb/basics/proc_lambda.rb
 
 # In Ruby, both Proc and Lambda are callable objects, but they have an important difference in how they handle return.
 

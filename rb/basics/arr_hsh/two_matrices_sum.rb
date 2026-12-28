@@ -1,4 +1,4 @@
-# ruby arr_hsh/two_matrices_sum.rb
+# ruby rb/basics/arr_hsh/two_matrices_sum.rb
 
 # Ruby program to add two matrices
 

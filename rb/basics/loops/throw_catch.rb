@@ -1,4 +1,4 @@
-# ruby basics/loops/throw_catch.rb
+# ruby rb/basics/loops/throw_catch.rb
 
 catch (:my_label) do
   puts "This is before the catch block."

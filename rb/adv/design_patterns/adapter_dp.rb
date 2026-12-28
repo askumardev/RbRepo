@@ -39,4 +39,4 @@ new_printer.print("Hello, World!....")
 # Output: New Printing: Hello, World!....
 
 
-# ruby design_patterns/adapter_dp.rb
+# ruby rb/adv/design_patterns/adapter_dp.rb

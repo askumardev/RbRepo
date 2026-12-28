@@ -20,4 +20,4 @@ users.each do |user|
   end
 end
 
-# ruby basics/loops/case_pattern.rb
+# ruby rb/basics/loops/case_pattern.rb

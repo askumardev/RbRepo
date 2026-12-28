@@ -12,4 +12,4 @@ end
 
 puts Hello.new.greet  # => Hello Satish
 
-# ruby adv/meta/alias.rb
+# ruby rb/adv/meta_prog/alias.rb

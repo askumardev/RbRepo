@@ -35,7 +35,7 @@ def remove_duplicates_using_hash(arr)
 end
 p remove_duplicates_using_hash(arr)
 
-# ruby arr_hsh/arr_uniq_array_hash.rb
+# ruby rb/basics/arr_hsh/arr_uniq_array_hash.rb
 
 # Each of these methods will remove duplicates from an array without using the uniq method.
 # The hash-based approach (Method 1) and the Set-based approach (Method 3) generally offer better performance for large arrays

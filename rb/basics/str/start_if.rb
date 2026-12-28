@@ -1,4 +1,4 @@
-# ruby basics/String/start_if.rb
+# ruby rb/basics/str/start_if.rb
 
 def start_if(str)
   return str[0, 2] == "if";

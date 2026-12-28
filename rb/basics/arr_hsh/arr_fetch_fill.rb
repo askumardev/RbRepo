@@ -1,4 +1,4 @@
-# ruby arr_hsh/arr_fetch_fill.rb
+# ruby rb/basics/arr_hsh/arr_fetch_fill.rb
 
 # Ruby program to fetch element from array based on index and fill elements
 

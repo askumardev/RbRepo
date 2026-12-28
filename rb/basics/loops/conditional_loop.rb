@@ -8,4 +8,4 @@ loop do
 end
 
 
-# ruby basics/loops/conditional_loop.rb
+# ruby rb/basics/loops/conditional_loop.rb

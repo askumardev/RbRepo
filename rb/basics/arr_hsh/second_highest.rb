@@ -33,4 +33,4 @@ end
 # 2
 # 4
 
-# ruby arr_hsh/second_highest.rb
+# ruby rb/basics/arr_hsh/second_highest.rb

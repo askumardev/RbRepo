@@ -1,4 +1,4 @@
-# ruby arr_hsh/scan.rb
+# ruby rb/basics/arr_hsh/scan.rb
 
 # Write a method that accepts an array of strings.
 # Each string contains text and ends with a percentage value.

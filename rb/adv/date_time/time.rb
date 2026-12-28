@@ -7,4 +7,4 @@ currentDateTime = date_time.inspect();
 puts "Current Date Time: " + currentDateTime ;
 
 
-# ruby adv/date_time/time.rb
+# ruby rb/adv/date_time/time.rb

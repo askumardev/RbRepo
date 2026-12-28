@@ -1,4 +1,4 @@
-# ruby basics/ObjClsOop/initializer.rb
+# ruby rb/basics/oops/initializer.rb
 
 class Abc
   def initialize(a: a, b: b)

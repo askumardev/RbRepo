@@ -1,4 +1,4 @@
-# ruby basics/nil_empty_blank_test.rb
+# ruby rb/basics/nil_empty_blank_test.rb
 
 require 'active_support'
 require 'active_support/core_ext/object/blank'

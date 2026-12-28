@@ -1,4 +1,4 @@
-# ruby solid/open_closed.rb
+# ruby rb/adv/solid/2open_closed_OCP.rb
 
 
 class Payment

@@ -1,4 +1,4 @@
-# ruby basics/group_by_demo.rb
+# ruby rb/basics/group_by_demo.rb
 
 words = ["apple", "tree", "visit", "date", "elephant"]
 result = words.group_by { |word| word.length }

@@ -7,4 +7,4 @@ dayOfYear  = date_time.yday();
 p "Current day of year(Out of 365) is: ",dayOfYear;
 
 
-# ruby adv/date_time/current_day_of_year.rb
+# ruby rb/adv/date_time/current_day_of_year.rb

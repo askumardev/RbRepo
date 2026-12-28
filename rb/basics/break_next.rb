@@ -17,4 +17,4 @@ for i in 1..10
 end
 p next_arr #[1, 2, 3, 4, 5, 6, 8, 9, 10] --- skips the loop when i == 7
 
-# ruby basics/break_next.rb
+# ruby rb/basics/break_next.rb

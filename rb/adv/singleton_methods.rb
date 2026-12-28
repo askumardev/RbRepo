@@ -1,4 +1,4 @@
-# ruby adv/singleton_methods.rb
+# ruby rb/adv/singleton_methods.rb
 
 class Thing
   class << self

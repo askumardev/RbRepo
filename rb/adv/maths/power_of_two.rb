@@ -1,4 +1,4 @@
-# ruby adv/maths/power_of_two.rb
+# ruby rb/adv/maths/power_of_two.rb
 
 # Power of 2
 #

@@ -13,4 +13,4 @@ end
 puts "User continues browsing..."
 sleep 5   # keep program alive
 
-# ruby adv/background_jobs/using_thread.rb
+# ruby rb/adv/background_jobs/using_thread.rb

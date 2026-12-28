@@ -1,4 +1,4 @@
-# ruby basics/nil_false_true.rb
+# ruby rb/basics/nil_false_true.rb
 
 # In Ruby, nil, false, and true are special objects that represent the concepts of 
 # "nothing," "falseness," and "truth," respectively.

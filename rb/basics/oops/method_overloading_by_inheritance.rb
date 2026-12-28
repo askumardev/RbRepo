@@ -27,4 +27,4 @@ derived_obj.add(2, 3, 4)      # Calls Derived#add with 3 arguments, prints "Deri
 derived_obj.add(2, 3, 4, 5) 
 derived_obj.add(2, 3, 4, 5, 6) 
 
-# ruby basics/method_overloading_by_inheritance.rb
+# ruby rb/basics/oops/method_overloading_by_inheritance.rb

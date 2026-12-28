@@ -1,4 +1,4 @@
-# ruby adv/maths/average_mean.rb
+# ruby rb/adv/maths/average_mean.rb
 
 # A ruby program for finding average mean
 

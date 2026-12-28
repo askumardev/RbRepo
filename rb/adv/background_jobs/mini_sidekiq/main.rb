@@ -22,7 +22,7 @@ puts "Jobs enqueued!"
 sleep 10
 
 
-# ruby adv/background_jobs/mini_sidekiq/main.rb
+# ruby rb/adv/background_jobs/mini_sidekiq/main.rb
 
 
 #Push job → Queue → Worker → Execute → Retry

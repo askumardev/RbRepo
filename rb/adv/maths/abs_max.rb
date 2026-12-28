@@ -1,4 +1,4 @@
-# ruby adv/maths/abs_max.rb
+# ruby rb/adv/maths/abs_max.rb
 
 # A ruby program to find absolute maximum
 # Mathematical representation of abs max = ((a + b + absoulte(a - b)) / 2)

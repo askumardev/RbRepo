@@ -1,4 +1,4 @@
-# ruby arr_hsh/richest_customer_wealth.rb
+# ruby rb/basics/arr_hsh/richest_customer_wealth.rb
 
 # Challenge name: Richest Customer Wealth
 #

@@ -1,4 +1,4 @@
-# ruby basics/ObjClsOop/Calculator.rb
+# ruby rb/adv/misc/Calculator.rb
 
 class Calculator
   def initialize(val = 0)

@@ -1,4 +1,4 @@
-# ruby basics/literals.rb
+# ruby rb/basics/literals.rb
 
 # A literal is any notation that lets you to represent a fixed value in source code. Below are literals in ruby
 # nil is a way of expressing 'nothing'

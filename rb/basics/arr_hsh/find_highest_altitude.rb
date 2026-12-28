@@ -1,4 +1,4 @@
-# ruby arr_hsh/find_highest_altitude.rb
+# ruby rb/basics/arr_hsh/find_highest_altitude.rb
 
 # Find the Highest Altitude
 

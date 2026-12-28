@@ -1,4 +1,4 @@
-# ruby basics/String/str.rb
+# ruby rb/basics/str/str.rb
 
 "ruby".size     # 4
 "".size == 0    # true

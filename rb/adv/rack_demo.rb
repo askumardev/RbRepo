@@ -1,4 +1,4 @@
-# bundle exec ruby adv/rack_demo.rb
+# bundle exec ruby rb/adv/rack_demo.rb
 
 require 'rack'
 require 'thin'
@@ -147,7 +147,7 @@ end
 
 # Rackup::Handler::Thin.run(app, Port: 9292)
 
-# bundle exec ruby adv/rack_ex.rb
+# bundle exec ruby rb/adv/rack_demo.rb
 # http://localhost:9292/hello.json
 
 # https://www.youtube.com/watch?v=C4wy8L--FmE

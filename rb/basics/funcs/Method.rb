@@ -1,4 +1,4 @@
-# ruby basics/Method.rb
+# ruby rb/basics/funcs/Method.rb
 
 def hello
   puts "Hello, World!"

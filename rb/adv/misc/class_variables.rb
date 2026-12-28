@@ -1,4 +1,4 @@
-# ruby basics/ObjClsOop/class_variables.rb
+# ruby rb/adv/misc/class_variables.rb
 
 class Test
   @@test = "Sample class variable text"

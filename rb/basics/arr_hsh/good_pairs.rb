@@ -1,4 +1,4 @@
-# ruby arr_hsh/good_pairs.rb
+# ruby rb/basics/arr_hsh/good_pairs.rb
 
 # Challenge name: Number of good pairs
 #

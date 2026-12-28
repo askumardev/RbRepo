@@ -1,4 +1,4 @@
-# ruby arr_hsh/remove_elements.rb
+# ruby rb/basics/arr_hsh/remove_elements.rb
 
 # Arrays - Remove Elements
 #

@@ -12,4 +12,4 @@ missing = (0..n).to_a - arr
 puts missing.first
 
 
-# ruby arr_hsh/missing_element.rb
+# ruby rb/basics/arr_hsh/missing_element.rb

@@ -1,4 +1,4 @@
-# ruby arr_hsh/get_products_elements.rb
+# ruby rb/basics/arr_hsh/get_products_elements.rb
 
 # Arrays - Get Products of all other elements in Ruby
 

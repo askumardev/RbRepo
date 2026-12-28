@@ -30,4 +30,4 @@ end
 puts Parent.count  # 10 ❗ (unexpected)
 
 
-# ruby basics/classVarDemo.rb
+# ruby rb/basics/oops/classVarDemo.rb

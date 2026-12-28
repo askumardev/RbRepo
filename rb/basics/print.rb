@@ -1,4 +1,4 @@
-# ruby basics/print.rb
+# ruby rb/basics/print.rb
 
 # print : Displays object without new line. Allows you to print multiple times on the same line
 

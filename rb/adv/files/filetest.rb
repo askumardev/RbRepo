@@ -12,7 +12,7 @@ puts "Extention: "+ffextn
 path_name= File.dirname  file
 puts "Path name: "+path_name
 
-# ruby adv/files/filetest.rb
+# ruby rb/adv/files/filetest.rb
 
 # File name: test.rb
 # Base name: test

@@ -1,4 +1,4 @@
-# ruby adv/maths/sum_of_digits.rb
+# ruby rb/adv/maths/sum_of_digits.rb
 
 # Given a number, find sum of its digits.
 

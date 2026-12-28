@@ -1,4 +1,4 @@
-# ruby solid/interface_segregation_principle.rb
+# ruby rb/adv/solid/4interface_segregation_ISP.rb
 
 module Workable
   def work; end

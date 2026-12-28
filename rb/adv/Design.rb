@@ -1,4 +1,4 @@
-# ruby adv/Design.rb
+# ruby rb/adv/Design.rb
 
 require "mscorlib"
 require "System.Collections.Generic, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a"

@@ -1,4 +1,4 @@
-# ruby basics/range_demo.rb
+# ruby rb/basics/range_demo.rb
 
 num_range1 = (5..8).to_a();
 num_range2 = (5...8).to_a();

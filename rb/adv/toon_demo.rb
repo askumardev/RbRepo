@@ -1,4 +1,4 @@
-# ruby adv/toon_demo.rb
+# ruby rb/adv/toon_demo.rb
 
 require 'net/http'
 require 'json'

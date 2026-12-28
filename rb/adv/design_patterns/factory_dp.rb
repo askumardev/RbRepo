@@ -36,7 +36,7 @@ animal = AnimalFactory.create_animal(:cat)
 puts animal.speak  # Output: Meow!
 
 
-# ruby design_patterns/factory_dp.rb
+# ruby rb/adv/design_patterns/factory_dp.rb
 
 # class Endpoint
 #   def home(params)

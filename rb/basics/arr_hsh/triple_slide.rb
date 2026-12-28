@@ -4,4 +4,4 @@ result = arr.each_cons(3).map(&:max)
 
 p result
 
-# ruby arr_hsh/triple_slide.rb
+# ruby rb/basics/arr_hsh/triple_slide.rb

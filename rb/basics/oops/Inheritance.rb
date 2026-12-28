@@ -1,4 +1,4 @@
-# ruby basics/ObjClsOop/Inheritance.rb
+# ruby rb/basics/oops/Inheritance.rb
 
 #implements BulbInterface
 class Bulb

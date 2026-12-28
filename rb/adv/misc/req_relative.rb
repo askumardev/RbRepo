@@ -1,4 +1,4 @@
-# ruby adv/oops/req_relative.rb
+# ruby rb/adv/misc/req_relative.rb
 
 require_relative '../../lib/addition.rb'
 #require 'memory'

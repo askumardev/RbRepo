@@ -1,4 +1,4 @@
-# ruby adv/sel_coll_map.rb
+# ruby rb/adv/sel_coll_map.rb
 
 list = (1..10).to_a
 

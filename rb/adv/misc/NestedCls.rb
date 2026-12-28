@@ -1,4 +1,4 @@
-# ruby basics/ObjClsOop/NestedCls.rb
+# ruby rb/adv/misc/NestedCls.rb
 
 class OuterClass
   class NestedClass

@@ -1,4 +1,4 @@
-# ruby solid/liskov_substitution_principle.rb
+# ruby rb/adv/solid/3liskov_substitution_LSP.rb
 
 class Bird
 end

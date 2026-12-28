@@ -35,4 +35,4 @@ number = 1234
 puts number_to_words(number)  # Output: "one thousand two hundred thirty-four"
 
 
-# ruby adv/humanize_demo.rb
+# ruby rb/adv/humanize_demo.rb

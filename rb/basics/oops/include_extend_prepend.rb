@@ -1,4 +1,4 @@
-# ruby adv/oops/include_extend_prepend.rb
+# ruby rb/basics/oops/include_extend_prepend.rb
 
 module Greet
   def say

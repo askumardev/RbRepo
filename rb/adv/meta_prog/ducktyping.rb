@@ -1,4 +1,4 @@
-# ruby adv/meta/ducktyping.rb
+# ruby rb/adv/meta_prog/ducktyping.rb
 
 # Duck typing is a concept in programming languages like Ruby that relies on the
 # principle that the suitability of an object is

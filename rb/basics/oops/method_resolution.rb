@@ -1,4 +1,4 @@
-# ruby basics/method_resolution.rb
+# ruby rb/basics/oops/method_resolution.rb
 
 # module MyModule
 #   def my_method

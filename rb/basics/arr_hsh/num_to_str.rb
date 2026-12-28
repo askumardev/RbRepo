@@ -1,4 +1,4 @@
-# ruby arr_hsh/num_to_str.rb
+# ruby rb/basics/arr_hsh/num_to_str.rb
 
 class IndianNumberToWords
   ONES = %w[

@@ -1,6 +1,6 @@
 # reverse array without using reverse method
 
-# ruby arr_hsh/arr_rev.rb
+# ruby rb/basics/arr_hsh/arr_rev.rb
 
 array = [1, 2, 3]
 

@@ -1,4 +1,4 @@
-# ruby basics/loops/until_loop.rb
+# ruby rb/basics/loops/until_loop.rb
 
 # until loop executes while condition is false
 

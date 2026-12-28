@@ -1,4 +1,4 @@
-# ruby basics/ObjClsOop/private_test.rb
+# ruby rb/adv/misc/private_test.rb
 
 class User
   def some_public_method

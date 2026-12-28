@@ -1,4 +1,4 @@
-# ruby basics/ObjClsOop/method_overriding.rb
+# ruby rb/basics/oops/method_overriding.rb
 
 class GrandParent
   def say(message)

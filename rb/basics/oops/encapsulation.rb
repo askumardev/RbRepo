@@ -1,4 +1,4 @@
-# ruby basics/oops/encapsulation.rb
+# ruby rb/basics/oops/encapsulation.rb
 
 # Encapsulation means wrapping data (variables) and methods together inside a class and controlling access to that data.
 

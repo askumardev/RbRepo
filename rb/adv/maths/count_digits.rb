@@ -1,4 +1,4 @@
-# ruby adv/maths/count_digits.rb
+# ruby rb/adv/maths/count_digits.rb
 
 # Given a number, find number of digits in it.
 

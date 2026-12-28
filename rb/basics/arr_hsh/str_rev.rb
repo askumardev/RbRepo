@@ -1,4 +1,4 @@
-# ruby arr_hsh/str_rev.rb
+# ruby rb/basics/arr_hsh/str_rev.rb
 
 str = "BLUE SKY"
 puts "------Simplest way by using split, reverse and join methods-----"

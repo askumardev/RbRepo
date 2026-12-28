@@ -1,4 +1,4 @@
-# ruby arr_hsh/swap_hsh_key_value.rb
+# ruby rb/basics/arr_hsh/swap_hsh_key_value.rb
 
 original_hash = { a: 1, b: 2, c: 3 }
 

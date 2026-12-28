@@ -1,4 +1,4 @@
-# ruby arr_hsh/hash_with_indifferent_access.rb
+# ruby rb/basics/arr_hsh/hash_with_indifferent_access.rb
 
 require 'active_support/all'
 

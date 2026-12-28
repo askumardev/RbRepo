@@ -1,4 +1,4 @@
-# ruby adv/gc.rb
+# ruby rb/adv/gc.rb
 
 class MyObject
   def initialize(name)

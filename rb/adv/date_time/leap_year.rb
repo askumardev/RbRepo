@@ -9,4 +9,4 @@ year.each do |y|
   end
 end
 
-# ruby adv/date_time/leap_year.rb
+# ruby rb/adv/date_time/leap_year.rb

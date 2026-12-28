@@ -1,4 +1,4 @@
-# ruby basics/String/str_rev.rb
+# ruby rb/basics/str/str_rev.rb
 
 #string reverse without any methods
 s = "ruby programming"

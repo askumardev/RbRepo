@@ -1,4 +1,4 @@
-# ruby basics/loops/patterns.rb
+# ruby rb/basics/loops/patterns.rb
 puts ("-----Pattern 1-------")
 print "Enter Number for Rows", ": "
 rows = gets.chomp.to_i

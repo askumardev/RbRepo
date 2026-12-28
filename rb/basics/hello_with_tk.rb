@@ -1,4 +1,4 @@
-# ruby basics/hello_with_tk.rb
+# ruby rb/basics/hello_with_tk.rb
 
 require 'tk'
 

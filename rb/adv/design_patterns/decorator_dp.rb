@@ -47,4 +47,4 @@ puts coffee.description  # Output: Coffee, Milk, Sugar
 puts coffee.cost         # Output: 2.75
 
 
-# ruby design_patterns/decorator_dp.rb
+# ruby rb/adv/design_patterns/decorator_dp.rb

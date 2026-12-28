@@ -1,4 +1,4 @@
-# ruby arr_hsh/find_duplicates_in_array.rb
+# ruby rb/basics/arr_hsh/find_duplicates_in_array.rb
 
 # Find All Duplicates in an Array
 #

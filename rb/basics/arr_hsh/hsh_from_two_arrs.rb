@@ -8,4 +8,4 @@ arr1.each_with_index do |e,i|
 end
 p hsh
 
-# ruby arr_hsh/hsh_from_two_arrs.rb
+# ruby rb/basics/arr_hsh/hsh_from_two_arrs.rb

@@ -6,7 +6,7 @@
 # Input
 # nums = [0,1,0,3,12]
 
-# ruby algo/move_zeros.rb
+# ruby rb/adv/move_zeros.rb
 
 def move_zeros(arr)
   insert_pos = 0

@@ -1,4 +1,4 @@
-# ruby basics/var_visibility.rb
+# ruby rb/basics/oops/var_visibility.rb
 
 # This program demonstrates the functionality of class variables
 class Vehicle

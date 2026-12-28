@@ -13,7 +13,7 @@
 # Presenter: Contains the presentation logic and interacts with both the Model and the View.
 
 
-# ruby design_patterns/presenter_dp.rb
+# ruby rb/adv/design_patterns/presenter_dp.rb
 
 # Model
 class Calculator

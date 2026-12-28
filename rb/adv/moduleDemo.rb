@@ -1,4 +1,4 @@
-# ruby adv/moduleDemo.rb
+# ruby rb/adv/moduleDemo.rb
 
 module Swimmer
   def self.swim

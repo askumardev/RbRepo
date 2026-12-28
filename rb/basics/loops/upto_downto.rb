@@ -13,4 +13,4 @@ end
 puts "***upto alternate using blocks"
 5.upto(10) { |i| puts i}
 
-# ruby basics/loops/upto_downto.rb
+# ruby rb/basics/loops/upto_downto.rb

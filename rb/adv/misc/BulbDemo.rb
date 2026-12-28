@@ -1,4 +1,4 @@
-# ruby basics/ObjClsOop/BulbDemo.rb
+# ruby rb/adv/misc/BulbDemo.rb
 
 class Bulb
   #Class Variables 

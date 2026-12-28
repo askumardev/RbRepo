@@ -29,4 +29,4 @@ end
   
 
 
-# ruby basics/delegate.rb
+# ruby rb/basics/oops/delegate.rb

@@ -1,4 +1,4 @@
-# ruby basics/class_var_scope.rb
+# ruby rb/adv/misc/class_var_scope.rb
 
 # Defined within the Class:
 

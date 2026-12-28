@@ -1,4 +1,4 @@
-# ruby arr_hsh/shuffle_array.rb
+# ruby rb/basics/arr_hsh/shuffle_array.rb
 
 # Challenge name: Shuffle the array
 #

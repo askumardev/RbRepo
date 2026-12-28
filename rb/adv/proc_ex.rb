@@ -1,4 +1,4 @@
-# ruby adv/proc_ex.rb
+# ruby rb/adv/proc_ex.rb
 
 def run_procs(a, b)
   a.call

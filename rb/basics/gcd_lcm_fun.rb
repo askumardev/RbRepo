@@ -1,7 +1,7 @@
 # Ruby program to get the GCD and LCM using 
 # the gcdlcm() library function
 
-# ruby basics/gcd_lcm_fun.rb
+# ruby rb/basics/gcd_lcm_fun.rb
 
 print "Enter number1: ";
 num1 = gets.chomp.to_i;  

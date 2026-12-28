@@ -1,4 +1,4 @@
-# ruby adv/countdown_timer/server.rb
+# ruby rb/adv/countdown_timer/server.rb
 
 # http://localhost:4567/ in the browser
 

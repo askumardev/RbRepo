@@ -1,4 +1,4 @@
-# ruby basics/print_pyramid.rb
+# ruby rb/basics/funcs/print_pyramid.rb
 
 def multiple_string(str, n)
   return str*n

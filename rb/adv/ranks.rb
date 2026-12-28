@@ -1,4 +1,4 @@
-# ruby adv/ranks.rb
+# ruby rb/adv/ranks.rb
 
 def solution(ranks)
   rank = []

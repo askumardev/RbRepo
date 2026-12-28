@@ -1,4 +1,4 @@
-# ruby rb3/typeprof_test.rb
+# ruby rb/typeprof_test.rb
 
 class User
   def initialize(name:, age:)

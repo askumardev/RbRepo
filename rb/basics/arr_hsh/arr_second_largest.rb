@@ -19,4 +19,4 @@ end
 
 print "Second largest element is: ",large2,"\n";
 
-# ruby arr_hsh/arr_second_largest.rb
+# ruby rb/basics/arr_hsh/arr_second_largest.rb

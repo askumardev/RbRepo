@@ -1,4 +1,4 @@
-# ruby basics/yield_demo.rb
+# ruby rb/basics/yield_demo.rb
 
 # The yield keyword in Ruby is used to execute a block of code that is passed as an argument to a method.
 # This allows you to create flexible and reusable methods that can be customized with different blocks of code as needed.

@@ -37,4 +37,4 @@ subject.add_observer(observer2)
 
 subject.notify_observers
 
-# ruby design_patterns/observer_dp.rb
+# ruby rb/adv/design_patterns/observer_dp.rb

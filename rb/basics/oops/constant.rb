@@ -1,4 +1,4 @@
-# ruby basics/constant.rb
+# ruby rb/basics/oops/constant.rb
 
 class Message
   DEFAULT_MESSAGE = "Hello"

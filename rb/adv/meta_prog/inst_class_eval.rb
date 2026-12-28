@@ -1,4 +1,4 @@
-# ruby interview/inst_class_eval.rb
+# ruby rb/adv/meta_prog/inst_class_eval.rb
 
 p "--------------------class_eval---------------------------------"
 # class_eval

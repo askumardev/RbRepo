@@ -20,4 +20,4 @@ end
 
 consumer.join
 
-# ruby adv/producer_consumer.rb
+# ruby rb/adv/producer_consumer.rb

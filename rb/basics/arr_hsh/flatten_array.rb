@@ -35,4 +35,4 @@ nested_array = [1, [2, 3], [4, [5, 6]], 7]
 one_dimensional_array = deep_flatten(nested_array)
 puts one_dimensional_array.inspect
 
-# ruby arr_hsh/flatten_array.rb
+# ruby rb/basics/arr_hsh/flatten_array.rb

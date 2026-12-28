@@ -1,4 +1,4 @@
-# ruby arr_hsh/vowel_consonents.rb
+# ruby rb/basics/arr_hsh/vovel_consonents.rb
 
 str = "satish Kumar"
 arr = str.chars

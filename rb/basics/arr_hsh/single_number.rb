@@ -1,4 +1,4 @@
-# ruby arr_hsh/single_number.rb
+# ruby rb/basics/arr_hsh/single_number.rb
 
 # Challenge name: Single Number
 #

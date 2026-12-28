@@ -1,4 +1,4 @@
-# ruby adv/add_numbers_str.rb
+# ruby rb/adv/add_numbers_str.rb
 
 print "Enter a number string: "
 str = gets.chomp

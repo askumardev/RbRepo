@@ -1,4 +1,4 @@
-# ruby arr_hsh/sudoku.rb
+# ruby rb/basics/arr_hsh/sudoku.rb
 
 # Challenge name: Valid Sudoku
 

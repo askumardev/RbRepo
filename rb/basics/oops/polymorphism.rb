@@ -1,4 +1,4 @@
-# ruby basics/ObjClsOop/polymorphism.rb
+# ruby rb/basics/oops/polymorphism.rb
 
 class Vehicle
   def tyreType

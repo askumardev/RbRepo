@@ -1,4 +1,4 @@
-# ruby adv/splatter.rb
+# ruby rb/adv/splatter.rb
 
 prime = [3,5,7]
 

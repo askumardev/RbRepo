@@ -1,4 +1,4 @@
-# ruby basics/varDemo.rb
+# ruby rb/basics/varDemo.rb
 
 #Local Variables
 p "----Local Variables----"

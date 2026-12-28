@@ -1,4 +1,4 @@
-# ruby adv/titles.rb
+# ruby rb/adv/titles.rb
 
 require 'json'
 def getMovieTitles(substr)

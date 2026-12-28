@@ -1,4 +1,4 @@
-# ruby basics/love_ruby.rb
+# ruby rb/basics/love_ruby.rb
 
 # Output "I love Ruby"
 say = "I love Ruby"
