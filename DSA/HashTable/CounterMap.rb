@@ -1,4 +1,4 @@
-# ruby ds/HashTable/CounterMap.rb
+# ruby DSA/HashTable/CounterMap.rb
 
 class Counter
   def initialize()

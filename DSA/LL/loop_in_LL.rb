@@ -1,5 +1,5 @@
 # ruby program to detect loop in a linked list using Floyd's Cycle-Finding Algorithm
-# ruby ds/LL/loop_in_LL.rb
+# ruby DSA/LL/loop_in_LL.rb
 
 class Node
   attr_accessor :data, :next

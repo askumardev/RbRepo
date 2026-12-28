@@ -1,4 +1,4 @@
-# ruby ds/Sorting/cocktail_sort.rb
+# ruby DSA/Sorting/cocktail_sort.rb
 
 def cocktail_sort(array)
   start = 0

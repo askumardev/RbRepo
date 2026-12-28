@@ -1,4 +1,4 @@
-# ruby ds/Sorting/heap_sort.rb
+# ruby DSA/Sorting/heap_sort.rb
 
 # Algorithm: Heap-Sort
 # Time-Complexity: O(nlogn)

@@ -75,4 +75,4 @@ loop do
 end
 
 
-# ruby ds/String/str_demo.rb
+# ruby DSA/String/str_demo.rb

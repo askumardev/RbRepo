@@ -1,4 +1,4 @@
-# ruby ds/BinaryTree/invert.rb
+# ruby DSA/BinaryTree/invert.rb
 
 # Definition for a binary tree node.
 # class TreeNode

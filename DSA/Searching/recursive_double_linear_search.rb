@@ -1,4 +1,4 @@
-# ruby ds/Searching/recursive_double_linear_search.rb
+# ruby DSA/Searching/recursive_double_linear_search.rb
 
 # Iterate through the array to find the index of key using recursion.
 

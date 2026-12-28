@@ -1,4 +1,4 @@
-# ruby ds/LinkedList/circular_linked_list.rb
+# ruby DSA/LinkedList/circular_linked_list.rb
 
 # Define a node for the list
 class Node

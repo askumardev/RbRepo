@@ -1,4 +1,4 @@
-# ruby ds/Stack/StackExercise.rb
+# ruby DSA/Stack/StackExercise.rb
 
 def isBalancedParenthesis(expn)
   stk = []

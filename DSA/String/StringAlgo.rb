@@ -1,4 +1,4 @@
-# ruby ds/String/StringAlgo.rb
+# ruby DSA/String/StringAlgo.rb
 
 def matchExp(exp, str)
   return matchExpUtil(exp, str, 0, 0)

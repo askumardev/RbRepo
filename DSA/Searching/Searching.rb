@@ -1,4 +1,4 @@
-# ruby ds/Searching/Searching.rb
+# ruby DSA/Searching/Searching.rb
 
 require 'set'
 

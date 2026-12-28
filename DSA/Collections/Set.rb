@@ -1,4 +1,4 @@
-# ruby ds/Collections/Set.rb
+# ruby DSA/Collections/Set.rb
 
 require 'set'
 

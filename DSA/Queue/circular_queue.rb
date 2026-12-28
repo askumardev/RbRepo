@@ -1,4 +1,4 @@
-# ruby ds/Queue/circular_queue.rb
+# ruby DSA/Queue/circular_queue.rb
 
 # Challenge name: Circular Queue
 #

@@ -1,4 +1,4 @@
-# ruby ds/Graph/PQ.rb
+# ruby DSA/Graph/PQ.rb
 
 class PriorityQueue
   # Number of elements in PriorityQueue

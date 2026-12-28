@@ -1,4 +1,4 @@
-# ruby ds/Graph/Graph.rb
+# ruby DSA/Graph/Graph.rb
 
 require "PQ"
 

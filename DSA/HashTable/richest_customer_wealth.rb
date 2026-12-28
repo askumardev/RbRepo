@@ -1,4 +1,4 @@
-# ruby ds/HashTable/richest_customer_wealth.rb
+# ruby DSA/HashTable/richest_customer_wealth.rb
 
 # Challenge name: Richest Customer Wealth
 #

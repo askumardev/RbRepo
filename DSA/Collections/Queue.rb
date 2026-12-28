@@ -1,4 +1,4 @@
-# ruby ds/Collections/Queue.rb
+# ruby DSA/Collections/Queue.rb
 
 que = Queue.new()
 que.push(1)

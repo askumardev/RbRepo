@@ -1,4 +1,4 @@
-# ruby ds/Queue/QueueUsingStack.rb
+# ruby DSA/Queue/QueueUsingStack.rb
 
 class QueueUsingStack
   def initialize()

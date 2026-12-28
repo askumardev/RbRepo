@@ -1,4 +1,4 @@
-# ruby ds/HashTable/HashTableExercise.rb
+# ruby DSA/HashTable/HashTableExercise.rb
 
 require "CounterMap"
 require "set"

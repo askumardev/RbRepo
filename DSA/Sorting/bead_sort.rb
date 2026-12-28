@@ -1,4 +1,4 @@
-# ruby ds/Sorting/bead_sort.rb
+# ruby DSA/Sorting/bead_sort.rb
 
 class Array
   def columns

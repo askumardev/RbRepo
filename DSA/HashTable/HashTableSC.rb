@@ -1,4 +1,4 @@
-# ruby ds/HashTable/HashTableSC.rb
+# ruby DSA/HashTable/HashTableSC.rb
 
 class HashTableSC
   class Node

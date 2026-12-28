@@ -1,4 +1,4 @@
-# ruby ds/Searching/double_linear_search.rb
+# ruby DSA/Searching/double_linear_search.rb
 
 # Iterate through the array from both sides to find the index of search_item.
 

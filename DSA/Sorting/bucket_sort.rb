@@ -1,4 +1,4 @@
-# ruby ds/Sorting/bucket_sort.rb
+# ruby DSA/Sorting/bucket_sort.rb
 
 DEFAULT_BUCKET_SIZE = 5
 

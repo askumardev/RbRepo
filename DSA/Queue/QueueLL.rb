@@ -1,4 +1,4 @@
-# ruby ds/Queue/QueueLL.rb
+# ruby DSA/Queue/QueueLL.rb
 
 class Queue
   attr_accessor :head, :tail, :count

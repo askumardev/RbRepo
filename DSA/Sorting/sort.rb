@@ -1,4 +1,4 @@
-# ruby ds/Sorting/sort.rb
+# ruby DSA/Sorting/sort.rb
 
 arr = [1, 5, 7, 2, 3, 50, 78, 34, 89]
 

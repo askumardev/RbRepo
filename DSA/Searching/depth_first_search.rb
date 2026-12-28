@@ -1,4 +1,4 @@
-# ruby ds/Searching/depth_first_search.rb
+# ruby DSA/Searching/depth_first_search.rb
 
 # @param [Integer] start
 # @param [Integer] target

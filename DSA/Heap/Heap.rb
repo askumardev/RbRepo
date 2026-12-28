@@ -1,4 +1,4 @@
-# ruby ds/Heap/Heap.rb
+# ruby DSA/Heap/Heap.rb
 
 class Heap
   # Number of elements in Heap

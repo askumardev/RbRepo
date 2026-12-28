@@ -1,4 +1,4 @@
-# ruby ds/Sorting/merge_sort.rb
+# ruby DSA/Sorting/merge_sort.rb
 
 def merge_sort(array)
   return array if array.length <= 1

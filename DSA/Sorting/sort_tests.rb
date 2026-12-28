@@ -1,4 +1,4 @@
-# ruby ds/Sorting/sort_tests.rb
+# ruby DSA/Sorting/sort_tests.rb
 
 # SortTests provides general test cases for sorting function.
 # By using this module, tests can be implemented like this:

@@ -1,4 +1,4 @@
-# ruby ds/Sorting/pancake_sort.rb
+# ruby DSA/Sorting/pancake_sort.rb
 
 def pancake_sort(array)
   return array if array.length <= 1

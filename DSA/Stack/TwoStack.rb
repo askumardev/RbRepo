@@ -1,4 +1,4 @@
-# ruby ds/Stack/TwoStack.rb
+# ruby DSA/Stack/TwoStack.rb
 
 class TwoStack
   def initialize(size = 50)

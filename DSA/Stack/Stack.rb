@@ -1,4 +1,4 @@
-# ruby ds/Stack/Stack.rb
+# ruby DSA/Stack/Stack.rb
 
 class Stack
   def initialize(capacity=1000)

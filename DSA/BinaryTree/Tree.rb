@@ -1,4 +1,4 @@
-# ruby ds/BinaryTree/Tree.rb
+# ruby DSA/BinaryTree/Tree.rb
 
 class Tree
   class Node

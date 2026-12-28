@@ -1,4 +1,4 @@
-# ruby ds/LinkedList/Doubly.rb
+# ruby DSA/LinkedList/Doubly.rb
 
 class DoublyLinkedList
   attr_accessor :head, :tail, :count

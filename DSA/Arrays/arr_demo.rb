@@ -158,4 +158,4 @@ end
 # Start Program
 main
 
-# ruby ds/Arrays/arr_demo.rb
+# ruby DSA/Arrays/arr_demo.rb

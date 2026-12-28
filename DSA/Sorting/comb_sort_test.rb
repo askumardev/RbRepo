@@ -1,4 +1,4 @@
-# ruby ds/Sorting/comb_sort_test.rb
+# ruby DSA/Sorting/comb_sort_test.rb
 
 require 'minitest/autorun'
 require_relative './sort_tests'

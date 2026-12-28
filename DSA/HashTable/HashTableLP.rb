@@ -1,4 +1,4 @@
-# ruby ds/HashTable/HashTableLP.rb
+# ruby DSA/HashTable/HashTableLP.rb
 
 class HashTable
   def initialize(tSize)

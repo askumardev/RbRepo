@@ -1,4 +1,4 @@
-# ruby ds/String/TST.rb
+# ruby DSA/String/TST.rb
 
 class TST
   def initialize()

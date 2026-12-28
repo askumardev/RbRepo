@@ -1,4 +1,4 @@
-# ruby ds/Searching/ternary_search.rb
+# ruby DSA/Searching/ternary_search.rb
 
 #         Ternary Search
 # -------------------------------

@@ -1,4 +1,4 @@
-# ruby ds/HashTable/common_characters.rb
+# ruby DSA/HashTable/common_characters.rb
 
 # Challenge name: Find Common Characters
 #

@@ -1,4 +1,4 @@
-# ruby ds/Collections/Stack.rb
+# ruby DSA/Collections/Stack.rb
 
 stk = []
 stk.push(1)

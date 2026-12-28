@@ -1,4 +1,4 @@
-# ruby ds/String/tries/Trie.rb
+# ruby DSA/String/tries/Trie.rb
 
 class Trie
   class Node

@@ -1,4 +1,4 @@
-# ruby ds/String/palindrome.rb
+# ruby DSA/String/palindrome.rb
 
 # Challenge name: Valid Palindrome
 #

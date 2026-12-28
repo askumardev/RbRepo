@@ -1,4 +1,4 @@
-# ruby ds/HashTable/good_pairs.rb
+# ruby DSA/HashTable/good_pairs.rb
 
 # Challenge name: Number of good pairs
 #

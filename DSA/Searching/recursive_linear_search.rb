@@ -1,4 +1,4 @@
-# ruby ds/Searching/recursive_linear_search.rb
+# ruby DSA/Searching/recursive_linear_search.rb
 
 # A pure Ruby implementation of a recursive linear search algorithm
 

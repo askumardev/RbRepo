@@ -1,4 +1,4 @@
-# ruby ds/String/StringTree.rb
+# ruby DSA/String/StringTree.rb
 
 class StringTree
   class Node

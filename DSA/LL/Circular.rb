@@ -1,4 +1,4 @@
-# ruby ds/LinkedList/Circular.rb
+# ruby DSA/LinkedList/Circular.rb
 
 class CircularLinkedList
   attr_accessor :tail, :count

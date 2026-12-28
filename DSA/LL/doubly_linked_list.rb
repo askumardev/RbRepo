@@ -1,4 +1,4 @@
-# ruby ds/LinkedList/doubly_linked_list.rb
+# ruby DSA/LinkedList/doubly_linked_list.rb
 
 class DoublyLinkedList
   # Initialize the data structure here.

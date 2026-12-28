@@ -1,4 +1,4 @@
-# ruby ds/LL/LinkedList.rb
+# ruby DSA/LL/LinkedList.rb
 
 class Node
   attr_accessor :value, :next_node

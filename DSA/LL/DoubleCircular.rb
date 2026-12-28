@@ -1,4 +1,4 @@
-# ruby ds/LinkedList/DoubleCircular.rb
+# ruby DSA/LinkedList/DoubleCircular.rb
 
 class DoublyCircularLinkedList
   

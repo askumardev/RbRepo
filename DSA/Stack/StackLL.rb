@@ -1,4 +1,4 @@
-# ruby ds/Stack/StackLL.rb
+# ruby DSA/Stack/StackLL.rb
 
 class ListStack
   attr_accessor :head, :count

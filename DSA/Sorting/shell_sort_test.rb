@@ -1,4 +1,4 @@
-# ruby ds/Sorting/shell_sort_test.rb
+# ruby DSA/Sorting/shell_sort_test.rb
 
 require 'minitest/autorun'
 require_relative './sort_tests'

@@ -1,4 +1,4 @@
-# ruby ds/Sorting/BucketSort.rb
+# ruby DSA/Sorting/BucketSort.rb
 
 def BucketSort(array, lowerRange, upperRange)
   range = upperRange - lowerRange

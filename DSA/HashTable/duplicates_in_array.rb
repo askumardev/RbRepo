@@ -1,4 +1,4 @@
-# ruby ds/HashTable/duplicates_in_array.rb
+# ruby DSA/HashTable/duplicates_in_array.rb
 
 # Find All Duplicates in an Array
 #

@@ -1,4 +1,4 @@
-# ruby ds/String/almost_palindrome_checker.rb
+# ruby DSA/String/almost_palindrome_checker.rb
 
 # Challenge name: Almost Palindrome
 #

@@ -1,4 +1,4 @@
-# ruby ds/HashTable/anagram_checker.rb
+# ruby DSA/HashTable/anagram_checker.rb
 
 # Challenge name: Is anagram
 #

@@ -1,4 +1,4 @@
-# ruby ds/BinaryTree/preorder_traversal.rb
+# ruby DSA/BinaryTree/preorder_traversal.rb
 
 # Definition for a binary tree node.
 # class TreeNode

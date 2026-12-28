@@ -1,4 +1,4 @@
-# ruby ds/Queue/Queue.rb
+# ruby DSA/Queue/Queue.rb
 
 class Queue
   def initialize(size = 100)

@@ -1,4 +1,4 @@
-# ruby ds/Sorting/pancake_sort_test.rb
+# ruby DSA/Sorting/pancake_sort_test.rb
 
 
 require 'minitest/autorun'

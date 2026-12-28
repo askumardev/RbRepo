@@ -1,4 +1,4 @@
-# ruby ds/String/remove_vowels.rb
+# ruby DSA/String/remove_vowels.rb
 
 # Challenge name: Remove vowels from a string
 #

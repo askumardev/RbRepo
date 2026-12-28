@@ -1,4 +1,4 @@
-# ruby ds/Sorting/MergeSort.rb
+# ruby DSA/Sorting/MergeSort.rb
 
 def MergeSort(arr)
   size = arr.size

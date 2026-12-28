@@ -1,4 +1,4 @@
-# ruby ds/Collections/Set2.rb
+# ruby DSA/Collections/Set2.rb
 
 class Set
   def initialize()

@@ -1,4 +1,4 @@
-# ruby ds/Collections/Dictionary.rb
+# ruby DSA/Collections/Dictionary.rb
 
 # Create a Dictionary or map.
 hm = {} # (or hm = Hash.new)

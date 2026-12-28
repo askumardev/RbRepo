@@ -1,4 +1,4 @@
-# ruby ds/Sorting/QuickSort.rb
+# ruby DSA/Sorting/QuickSort.rb
 
 def QuickSort(arr)
   size = arr.size

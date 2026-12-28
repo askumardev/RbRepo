@@ -1,4 +1,4 @@
-# ruby ds/Sorting/shell_sort.rb
+# ruby DSA/Sorting/shell_sort.rb
 
 def shell_sort(a)
   n = a.length

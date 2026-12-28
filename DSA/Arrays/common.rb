@@ -27,4 +27,4 @@ result = find_common(arr1, arr2)
 
 puts "Common Integers: #{result}"
 
-# ruby ds/Arrays/common.rb
+# ruby DSA/Arrays/common.rb

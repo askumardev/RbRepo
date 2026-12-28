@@ -1,4 +1,4 @@
-# ruby ds/Collections/SingleLinkedList.rb
+# ruby DSA/Collections/SingleLinkedList.rb
 
 class LinkedList
   def initialize

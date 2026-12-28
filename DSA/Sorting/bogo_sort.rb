@@ -1,4 +1,4 @@
-# ruby ds/Sorting/bogo_sort.rb
+# ruby DSA/Sorting/bogo_sort.rb
 
 class Array
   def sorted?

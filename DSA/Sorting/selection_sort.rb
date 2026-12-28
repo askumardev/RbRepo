@@ -1,4 +1,4 @@
-# ruby ds/Sorting/selection_sort.rb
+# ruby DSA/Sorting/selection_sort.rb
 
 def selection_sort(array)
   n = array.length - 1

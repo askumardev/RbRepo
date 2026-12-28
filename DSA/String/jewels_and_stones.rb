@@ -1,4 +1,4 @@
-# ruby ds/String/jewels_and_stones.rb
+# ruby DSA/String/jewels_and_stones.rb
 
 # Challenge name: Jewels and Stones
 #
