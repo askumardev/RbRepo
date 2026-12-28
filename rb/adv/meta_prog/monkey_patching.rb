@@ -5,15 +5,17 @@
 # While it can be a powerful tool,
 # it should be used with caution as it can lead to unexpected behavior and maintenance challenges.
 
+# Reopening String adds this method to Ruby's existing String class.
 class String
   def say
+    # upcase returns an uppercase string; self refers to the receiver string.
     self.upcase + "!!!"
   end
 end
 
 puts "hello".say  # Output: HELLO!!!
 
-# In this example, we're adding a shout method to the existing String class, which was not originally part of the Ruby String class.
+# In this example, say is added to the existing String class.
 
 
 # class User

@@ -18,7 +18,8 @@ class MotorCycle
 end
 
 def test_drive(item)
-  item.drive # don't care what it is, all i care is that it can "drive"
+  # No class check is needed; any object that responds to drive can be used.
+  item.drive
 end
 
 test_drive(Car.new) #=> "Driving Car..."
@@ -27,6 +28,7 @@ test_drive(MotorCycle.new)  # "Driving MotorCycle..."
 
 class DTest
   def test(a, b)
+    # << appends to both strings and arrays, so either receiver can be used.
     a << b
   end
 end
