@@ -1,4 +1,4 @@
-# ruby leetcode/easy/7-reverse-integer.rb
+# ruby interview/leetcode/easy/7-reverse-integer.rb
 
 # Given a 32-bit signed integer, reverse digits of an integer.
 

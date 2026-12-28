@@ -1,4 +1,4 @@
-# ruby leetcode/medium/50-pow-x-n.rb
+# ruby interview/leetcode/medium/50-pow-x-n.rb
 
 # Implement pow(x, n), which calculates x raised to the power n (xn).
 

@@ -1,4 +1,4 @@
-# ruby leetcode/easy/121-best-time-to-buy-and-sell-stock.rb
+# ruby interview/leetcode/easy/121-best-time-to-buy-and-sell-stock.rb
 
 # Say you have an array for which the ith element is the price of a given stock on day i.
 

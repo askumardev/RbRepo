@@ -1,4 +1,4 @@
-# ruby leetcode/medium/347-top-k-freq-elements.rb
+# ruby interview/leetcode/medium/347-top-k-freq-elements.rb
 
 # Given a non-empty array of integers, return the k most frequent elements.
 

@@ -1,4 +1,4 @@
-# ruby leetcode/easy/278-first-bad-version.rb
+# ruby interview/leetcode/easy/278-first-bad-version.rb
 
 # You are a product manager and currently leading a team to develop a
 # new product. Unfortunately, the latest

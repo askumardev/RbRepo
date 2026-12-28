@@ -1,4 +1,4 @@
-# ruby leetcode/easy/374-guess-number-higher-or-lower.rb
+# ruby interview/leetcode/easy/374-guess-number-higher-or-lower.rb
 
 # We are playing the Guess Game. The game is as follows:
 

@@ -1,4 +1,4 @@
-# ruby leetcode/easy/28-implement-strStr().rb
+# ruby interview/leetcode/easy/28-implement-strStr().rb
 
 # Implement strStr().
 

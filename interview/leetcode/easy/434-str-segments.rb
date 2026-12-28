@@ -1,4 +1,4 @@
-# ruby leetcode/easy/434-str-segments.rb
+# ruby interview/leetcode/easy/434-str-segments.rb
 
 # Count the number of segments in a string, where a segment is defined to be a contiguous sequence of non-space characters.
 

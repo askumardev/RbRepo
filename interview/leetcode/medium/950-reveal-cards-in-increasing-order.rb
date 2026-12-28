@@ -1,4 +1,4 @@
-# ruby leetcode/medium/950-reveal-cards-in-increasing-order.rb
+# ruby interview/leetcode/medium/950-reveal-cards-in-increasing-order.rb
 
 # In a deck of cards, every card has a unique integer.  You can order the deck in any order you want.
 

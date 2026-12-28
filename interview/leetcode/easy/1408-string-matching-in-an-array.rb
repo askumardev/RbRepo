@@ -1,4 +1,4 @@
-# ruby leetcode/easy/1408-string-matching-in-an-array.rb
+# ruby interview/leetcode/easy/1408-string-matching-in-an-array.rb
 
 # Given an array of string words. Return all strings in words which is substring of another word in any order. 
 

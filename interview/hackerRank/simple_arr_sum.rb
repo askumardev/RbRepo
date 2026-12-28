@@ -1,4 +1,4 @@
-# ruby hackerRank/simple_arr_sum.rb
+# ruby interview/hackerRank/simple_arr_sum.rb
 
 require 'json'
 require 'stringio'

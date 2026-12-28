@@ -1,4 +1,4 @@
-# ruby leetcode/easy/234-palindrome-linked-list.rb
+# ruby interview/leetcode/easy/234-palindrome-linked-list.rb
 
 # Given a singly linked list, determine if it is a palindrome.
 

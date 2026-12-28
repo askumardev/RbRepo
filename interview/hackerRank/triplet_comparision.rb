@@ -1,3 +1,5 @@
+# ruby interview/hackerRank/triplet_comparision.rb
+
 def compareTriplets(a, b)
   alice_score = 0
   bob_score = 0
@@ -24,7 +26,6 @@ result = compareTriplets(a, b)
 puts result.join(" ")
 
 
-# ruby hackerRank/triplet_comparision.rb
 
 
 

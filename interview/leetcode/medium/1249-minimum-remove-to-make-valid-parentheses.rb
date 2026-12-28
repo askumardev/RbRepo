@@ -1,4 +1,4 @@
-# ruby leetcode/medium/1249-minimum-remove-to-make-valid-parentheses.rb
+# ruby interview/leetcode/medium/1249-minimum-remove-to-make-valid-parentheses.rb
 
 # Given a string s of '(' , ')' and lowercase English characters.
 

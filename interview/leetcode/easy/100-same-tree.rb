@@ -1,4 +1,4 @@
-# ruby leetcode/easy/100-same-tree.rb
+# ruby interview/leetcode/easy/100-same-tree.rb
 
 # Given two binary trees, write a function to check if they are the same or not.
 

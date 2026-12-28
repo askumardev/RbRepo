@@ -1,8 +1,9 @@
+# ruby interview/leetcode/easy/9_palindrome.rb
+
 # 9. Palindrome Number
 
 # Given an integer x, return true if x is a palindrome, and false otherwise.
 
-# ruby leetcode/easy/9_palindrome.rb
 
 def is_palindrome(x)
   return false unless x.is_a?(Integer)

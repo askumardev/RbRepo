@@ -1,4 +1,4 @@
-# ruby leetcode/easy/501-find-mode-in-bst.rb
+# ruby interview/leetcode/easy/501-find-mode-in-bst.rb
 
 # Given a binary search tree (BST) with duplicates, find all the mode(s) (the most frequently occurred element) in 
 # the given BST.

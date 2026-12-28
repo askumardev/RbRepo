@@ -1,4 +1,4 @@
-# ruby leetcode/easy/1450-number-of-students-doing-homework-at-given-time.rb
+# ruby interview/leetcode/easy/1450-number-of-students-doing-homework-at-given-time.rb
 
 # Given two integer arrays startTime and endTime and given an integer queryTime.
 

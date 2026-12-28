@@ -1,4 +1,4 @@
-# ruby leetcode/easy/205-isomorphic-strings.rb
+# ruby interview/leetcode/easy/205-isomorphic-strings.rb
 
 # Given two strings s and t, determine if they are isomorphic.
 

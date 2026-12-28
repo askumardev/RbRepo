@@ -1,4 +1,4 @@
-# ruby leetcode/medium/98-validate-binary-search-tree.rb
+# ruby interview/leetcode/medium/98-validate-binary-search-tree.rb
 
 # Given a binary tree, determine if it is a valid binary search tree (BST).
 

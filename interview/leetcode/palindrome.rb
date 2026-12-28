@@ -1,3 +1,5 @@
+# ruby interview/leetcode/palindrome.rb
+
 def is_palindrome(x)
   orig = x
 
@@ -13,4 +15,3 @@ end
 
 is_palindrome(121)
 
-# ruby leetcode/palindrome.rb

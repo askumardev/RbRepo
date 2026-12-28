@@ -1,4 +1,4 @@
-# ruby leetcode/medium/397-integer-replacement.rb
+# ruby interview/leetcode/medium/397-integer-replacement.rb
 
 # Given a positive integer n and you can do operations as follow:
 

@@ -1,4 +1,4 @@
-# ruby leetcode/easy/53_max_subarray.rb
+# ruby interview/leetcode/easy/53_max_subarray.rb
 
 
 # Given an integer array nums, find the subarray with the largest sum, and return its sum.

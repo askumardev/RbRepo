@@ -1,4 +1,4 @@
-# ruby leetcode/easy/326-power-of-three.rb
+# ruby interview/leetcode/easy/326-power-of-three.rb
 
 # Given an integer, write a function to determine if it is a power of three.
 

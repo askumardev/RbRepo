@@ -1,4 +1,4 @@
-# ruby leetcode/easy/905-sort-array-by-parity.rb
+# ruby interview/leetcode/easy/905-sort-array-by-parity.rb
 
 # Given an array A of non-negative integers, return an array consisting of all the even elements of A, 
 # followed by all the odd elements of A.

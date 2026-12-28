@@ -1,4 +1,4 @@
-# ruby leetcode/easy/383-ransom-note.rb
+# ruby interview/leetcode/easy/383-ransom-note.rb
 
 # Given an arbitrary ransom note string and another string containing letters from all the magazines, 
 # write a function that will return true if the ransom note can be constructed from the magazines ; 

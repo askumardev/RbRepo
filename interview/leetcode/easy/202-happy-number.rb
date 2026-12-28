@@ -1,4 +1,4 @@
-# ruby leetcode/easy/202-happy-number.rb
+# ruby interview/leetcode/easy/202-happy-number.rb
 
 # Write an algorithm to determine if a number n is "happy".
 

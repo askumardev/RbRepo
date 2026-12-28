@@ -1,4 +1,4 @@
-# ruby interview/hackerRank/sec_largest.rb  # Command used to run this Ruby program
+# ruby interview/hackerRank/sec_largest.rb
 
 def second_largest(arr)
   largest = arr[0]

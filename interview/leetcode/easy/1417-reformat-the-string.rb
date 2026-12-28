@@ -1,4 +1,4 @@
-# ruby leetcode/easy/1417-reformat-the-string.rb
+# ruby interview/leetcode/easy/1417-reformat-the-string.rb
 
 # Given alphanumeric string s. (Alphanumeric string is a string consisting of lowercase English letters and digits).
 

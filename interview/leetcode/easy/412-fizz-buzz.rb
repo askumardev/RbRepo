@@ -1,4 +1,4 @@
-# ruby leetcode/easy/412-fizz-buzz.rb
+# ruby interview/leetcode/easy/412-fizz-buzz.rb
 
 # Write a program that outputs the string representation of numbers from 1 to n.
 

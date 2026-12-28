@@ -1,4 +1,4 @@
-# ruby leetcode/easy/1431-kids-with-the-greatest-number-of-candies.rb
+# ruby interview/leetcode/easy/1431-kids-with-the-greatest-number-of-candies.rb
 
 # Given the array candies and the integer extraCandies, where candies[i] represents the number of candies that 
 # the ith kid has.

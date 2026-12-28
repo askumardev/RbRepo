@@ -1,4 +1,4 @@
-# ruby leetcode/easy/824-goat-latin.rb
+# ruby interview/leetcode/easy/824-goat-latin.rb
 
 # A sentence S is given, composed of words separated by spaces. Each word consists of
 # lowercase and uppercase letters only.

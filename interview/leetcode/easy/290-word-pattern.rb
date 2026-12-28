@@ -1,4 +1,4 @@
-# ruby leetcode/easy/290-word-pattern.rb
+# ruby interview/leetcode/easy/290-word-pattern.rb
 
 # Given a pattern and a string str, find if str follows the same pattern.
 

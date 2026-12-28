@@ -1,4 +1,4 @@
-# ruby leetcode/medium/848-shifting-letters.rb
+# ruby interview/leetcode/medium/848-shifting-letters.rb
 
 # We have a string S of lowercase letters, and an integer array shifts.
 

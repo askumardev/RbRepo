@@ -1,4 +1,4 @@
-# ruby leetcode/easy/2149_arrange_arr.rb
+# ruby interview/leetcode/easy/2149_arrange_arr.rb
 
 def rearrange_array(nums)
   result = Array.new(nums.length)

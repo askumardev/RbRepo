@@ -1,3 +1,5 @@
+# ruby interview/leetcode/two_numbers.rb
+
 def two_sum(nums, target)
   compared = {}
   nums.each_with_index do |num, i|
@@ -9,4 +11,3 @@ end
 
 p two_sum([3,2,4], 7)
 
-# ruby interview/leetcode/two_numbers.rb

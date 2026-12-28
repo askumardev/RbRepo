@@ -1,4 +1,4 @@
-# ruby leetcode/easy/485-max-consecutive-ones.rb
+# ruby interview/leetcode/easy/485-max-consecutive-ones.rb
 
 # Given a binary array, find the maximum number of consecutive 1s in this array.
 

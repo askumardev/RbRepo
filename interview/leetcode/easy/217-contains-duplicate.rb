@@ -1,4 +1,4 @@
-# ruby leetcode/easy/217-contains-duplicate.rb
+# ruby interview/leetcode/easy/217-contains-duplicate.rb
 
 # Given an array of integers, find if the array contains any duplicates.
 

@@ -1,4 +1,4 @@
-# ruby hackerRank/addition.rb
+# ruby interview/hackerRank/addition.rb
 
 # Complete the function solveMeFirst to compute the sum of two integers.
 # Example

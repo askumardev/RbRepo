@@ -1,4 +1,4 @@
-# ruby leetcode/easy/69-sqrt-x.rb
+# ruby interview/leetcode/easy/69-sqrt-x.rb
 
 # Implement int sqrt(int x).
 # Compute and return the square root of x, where x is guaranteed to be a non-negative integer.

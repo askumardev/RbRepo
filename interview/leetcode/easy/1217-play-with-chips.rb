@@ -1,4 +1,4 @@
-# ruby leetcode/easy/1217-play-with-chips.rb
+# ruby interview/leetcode/easy/1217-play-with-chips.rb
 
 # There are some chips, and the i-th chip is at position chips[i].
 

@@ -1,4 +1,4 @@
-# ruby leetcode/easy/125-valid-palindrome.rb
+# ruby interview/leetcode/easy/125-valid-palindrome.rb
 
 # Given a string, determine if it is a palindrome, considering only alphanumeric characters and ignoring cases.
 

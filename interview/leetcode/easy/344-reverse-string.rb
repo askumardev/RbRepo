@@ -1,4 +1,4 @@
-# ruby leetcode/easy/344-reverse-string.rb
+# ruby interview/leetcode/easy/344-reverse-string.rb
 
 # Write a function that reverses a string. The input string is given as an array of characters char[].
 

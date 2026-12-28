@@ -1,4 +1,4 @@
-# ruby leetcode/easy/929-unique-email-addresses.rb
+# ruby interview/leetcode/easy/929-unique-email-addresses.rb
 
 # Every email consists of a local name and a domain name, separated by the @ sign.
 

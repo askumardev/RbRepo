@@ -1,4 +1,4 @@
-# ruby leetcode/easy/409-longest-palindrome.rb
+# ruby interview/leetcode/easy/409-longest-palindrome.rb
 
 # Given a string which consists of lowercase or uppercase letters, find the length of the longest palindromes that 
 # can be built with those letters.

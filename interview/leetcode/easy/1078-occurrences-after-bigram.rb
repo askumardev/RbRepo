@@ -1,4 +1,4 @@
-# ruby leetcode/easy/1078-occurrences-after-bigram.rb
+# ruby interview/leetcode/easy/1078-occurrences-after-bigram.rb
 
 # Given words first and second, consider occurrences in some text of the form "first second third", where second 
 # comes immediately after first, and third comes immediately after second.

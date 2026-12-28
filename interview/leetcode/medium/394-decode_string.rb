@@ -1,3 +1,5 @@
+# ruby interview/leetcode/medium/394-decode_string.rb
+
 # # ruby interview/leetcode/medium/394-decode_string.rb
 
 def decode_string(s)

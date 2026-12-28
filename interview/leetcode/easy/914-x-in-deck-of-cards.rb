@@ -1,4 +1,4 @@
-# ruby leetcode/easy/914-x-in-deck-of-cards.rb
+# ruby interview/leetcode/easy/914-x-in-deck-of-cards.rb
 
 # In a deck of cards, each card has an integer written on it.
 

@@ -1,4 +1,4 @@
-# ruby leetcode/medium/647-palindromic-substrings.rb
+# ruby interview/leetcode/medium/647-palindromic-substrings.rb
 
 # Given a string, your task is to count how many palindromic substrings in this string.
 

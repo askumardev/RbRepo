@@ -4,7 +4,6 @@
 # Get all pairs that add up to the target
 # the output should be [[0, 3], [2, 4]], as both pairs (2, 7) and (11, -2) add up to 9.
 
-# ruby leetcode/easy/1_two_sum.rb
 
 #----------------------------------------
 # Two Sum - Production / Interview Ready
