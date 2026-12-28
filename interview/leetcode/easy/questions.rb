@@ -1,8 +1,8 @@
 LeetCode Easy Problems
-Free-problem practice reference | Question statements
 
 Scope note: The uploaded reference file contains 136 problem statements. This document preserves and formats those supplied entries; it is not a complete catalog of every currently free Easy problem on LeetCode. LeetCode's free/Premium availability and problem catalog can change. Problem statements are reproduced from your supplied reference, not independently verified against today's catalog.
 How to use this document: Each problem includes its LeetCode number, title, statement, and example when present in the reference.
+
 Problem Index
 •	1. Two Sum
 •	9. Palindrome Number
