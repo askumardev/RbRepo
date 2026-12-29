@@ -25,3 +25,33 @@ how redis executes the job queued
 proc vs lambda
 
 service objects vs concerns
+
+#################29122026##############################
+
+users = User.all
+
+users.each do |user|
+  puts user.posts.count
+end
+
+class UsersController < ApplicationController
+  def create
+    user = User.create(params[:user])
+    render json: user
+  end
+
+  def search
+    User.where("email LIKE '#{params[:email]}'")
+  end
+end
+
+
+
+str = "ruby ror rails ruby ror ruby"
+arr = str.split
+# ["ruby",...."ruby"]
+hsh = arr.tally
+p hsh
+max = hsh.values.max
+p max
+p hsh.select{|k,v| v==max}.keys
