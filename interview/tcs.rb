@@ -1,6 +1,6 @@
 Request response cycle
 
-where ddoes rack come into picture
+where does rack come into picture
 
 what type of authentication provided at controller level and at rack level
 
@@ -55,3 +55,22 @@ p hsh
 max = hsh.values.max
 p max
 p hsh.select{|k,v| v==max}.keys
+
+
+req resp life cycle
+resources in routes.rb
+collection vs member
+
+million records and how to update a  column
+.all vs find_by_batches
+
+
+eager_load vs includes
+
+slow query improvement
+
+instance_eval vs class_eval and where they are used
+
+2 users try to book a item. wht to do?
+
+after_save vs after_commit
