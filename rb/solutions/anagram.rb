@@ -1,10 +1,11 @@
-# ruby solutions/anagram.rb
-require 'pry'
+# ruby rb/solutions/anagram.rb
+# require 'pry'
 
 def count_anagrams(parent, child)
   # Remove spaces and convert to lowercase for case-insensitive comparison
   parent = parent.downcase.gsub(/\s+/, '')
   child = child.downcase.gsub(/\s+/, '')
+  p "Parent: #{parent}, Child: #{child}"
 
   # Initialize a counter for the number of occurrences
   count = 0
