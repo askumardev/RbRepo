@@ -120,6 +120,18 @@ Searching user by email: abc@test.com
 
 Whenever `method_missing` is used, `respond_to_missing?` should also be implemented.
 
+`method_missing` handles a call only after Ruby cannot find a regular method.
+It does not automatically tell Ruby's reflection APIs that the dynamic method
+exists. Without `respond_to_missing?`, a call such as `user.find_by_email(...)`
+may work, while `user.respond_to?(:find_by_email)` returns `false`.
+
+That mismatch can confuse callers and libraries that use `respond_to?` to
+inspect an object's supported API. `respond_to_missing?` makes reflection
+consistent with the methods handled by `method_missing`. Keep the two checks in
+sync, and return `true` only for method names that `method_missing` actually
+supports. Calling `super` preserves the normal reflection behavior for other
+methods.
+
 ```ruby
 class User
   def method_missing(method_name, *args)
@@ -320,6 +332,19 @@ Prefer refinements when possible.
 ---
 
 # 10. Refinements (Safer Alternative to Monkey Patching)
+
+`refine String do ... end` defines methods that modify `String` only within a
+refinement's scope. Unlike reopening `String` directly, it does not add the
+method globally for every file that loads the module.
+
+`using StringExtension` activates the refinements declared by that module for
+code in the current lexical scope, from the `using` statement onward. In this
+example, `"hello".shout` works in the scope where `using` appears, but code in
+another file does not automatically see `shout`.
+
+`using` can be called at the top level or in a class/module body, but not from
+inside a method. Refinements are still implicit behavior, so keep their scope
+small and make the activation easy to find.
 
 ```ruby
 module StringExtension
