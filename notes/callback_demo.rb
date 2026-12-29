@@ -1,6 +1,100 @@
 rails generate model CallbackDemo name:string status:string
 rails db:migrate
 
+class CallbackDemo < ApplicationRecord
+  # 1. Initialization callbacks
+  after_initialize do
+    puts "01. after_initialize"
+  end
+
+  after_find do
+    puts "02. after_find"
+  end
+
+  # 2. Validation callbacks
+  before_validation do
+    puts "03. before_validation"
+  end
+
+  after_validation do
+    puts "04. after_validation"
+  end
+
+  # 3. Save callbacks
+  before_save do
+    puts "05. before_save"
+  end
+
+  around_save do |_record, block|
+    puts "06. around_save - before yield"
+    block.call
+    puts "07. around_save - after yield"
+  end
+
+  after_save do
+    puts "08. after_save"
+  end
+
+  # 4. Create callbacks
+  before_create do
+    puts "09. before_create"
+  end
+
+  around_create do |_record, block|
+    puts "10. around_create - before yield"
+    block.call
+    puts "11. around_create - after yield"
+  end
+
+  after_create do
+    puts "12. after_create"
+  end
+
+  # 5. Update callbacks
+  before_update do
+    puts "13. before_update"
+  end
+
+  around_update do |_record, block|
+    puts "14. around_update - before yield"
+    block.call
+    puts "15. around_update - after yield"
+  end
+
+  after_update do
+    puts "16. after_update"
+  end
+
+  # 6. Destroy callbacks
+  before_destroy do
+    puts "17. before_destroy"
+  end
+
+  around_destroy do |_record, block|
+    puts "18. around_destroy - before yield"
+    block.call
+    puts "19. around_destroy - after yield"
+  end
+
+  after_destroy do
+    puts "20. after_destroy"
+  end
+
+  # 7. Touch callback
+  after_touch do
+    puts "21. after_touch"
+  end
+
+  # 8. Transaction callbacks
+  after_commit do
+    puts "22. after_commit"
+  end
+
+  after_rollback do
+    puts "23. after_rollback"
+  end
+end
+
 rails console
 
 Test 1: Create a record
